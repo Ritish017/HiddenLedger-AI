@@ -1,0 +1,21 @@
+# Never commit OAuth credentials, tokens, or API keys
+*client_secret*.json
+*token*.json
+out/yt_token.json
+out/yt_upload_state.json
+.env
+.env.*
+!.env.example
+
+# Build & heavy dependency caches
+node_modules/
+build/
+.remotion/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*_silent.mp4
+*.norm.mp4
+*.crf20.mp4
+*.opt.mp4

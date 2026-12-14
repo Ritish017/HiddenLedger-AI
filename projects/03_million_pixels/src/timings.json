@@ -1,0 +1,694 @@
+{
+  "totalDurationSec": 38.54,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 6.6
+    },
+    {
+      "id": "anchor",
+      "start": 6.6,
+      "end": 11.72
+    },
+    {
+      "id": "mechanism",
+      "start": 11.72,
+      "end": 19.14
+    },
+    {
+      "id": "snowball",
+      "start": 19.14,
+      "end": 25.37
+    },
+    {
+      "id": "auction",
+      "start": 25.37,
+      "end": 31.57
+    },
+    {
+      "id": "punchline",
+      "start": 31.57,
+      "end": 38.54
+    }
+  ],
+  "pills": [
+    {
+      "text": "In 2005 a broke",
+      "start": 0.097,
+      "end": 1.522
+    },
+    {
+      "text": "21-year-old student made",
+      "start": 1.534,
+      "end": 2.936
+    },
+    {
+      "text": "over one million",
+      "start": 2.959,
+      "end": 3.707
+    },
+    {
+      "text": "dollars selling blank",
+      "start": 3.73,
+      "end": 4.664
+    },
+    {
+      "text": "squares on a",
+      "start": 4.676,
+      "end": 5.26
+    },
+    {
+      "text": "single webpage",
+      "start": 5.284,
+      "end": 6.207
+    },
+    {
+      "text": "Alex Tew needed",
+      "start": 7.021,
+      "end": 7.839
+    },
+    {
+      "text": "tuition money so",
+      "start": 7.862,
+      "end": 8.843
+    },
+    {
+      "text": "he built a",
+      "start": 8.855,
+      "end": 9.276
+    },
+    {
+      "text": "one-thousand by one-thousand",
+      "start": 9.299,
+      "end": 10.619
+    },
+    {
+      "text": "pixel grid",
+      "start": 10.631,
+      "end": 11.308
+    },
+    {
+      "text": "He sold each",
+      "start": 12.126,
+      "end": 12.699
+    },
+    {
+      "text": "pixel for one",
+      "start": 12.722,
+      "end": 13.47
+    },
+    {
+      "text": "dollar in tiny",
+      "start": 13.493,
+      "end": 14.252
+    },
+    {
+      "text": "ten-by-ten blocks",
+      "start": 14.276,
+      "end": 15.315
+    },
+    {
+      "text": "Early buyers snapped",
+      "start": 16.122,
+      "end": 17.091
+    },
+    {
+      "text": "up spaces for",
+      "start": 17.114,
+      "end": 17.804
+    },
+    {
+      "text": "logos and links",
+      "start": 17.827,
+      "end": 18.738
+    },
+    {
+      "text": "Media picked it",
+      "start": 19.544,
+      "end": 20.222
+    },
+    {
+      "text": "up brands rushed",
+      "start": 20.245,
+      "end": 21.192
+    },
+    {
+      "text": "in and within",
+      "start": 21.215,
+      "end": 21.939
+    },
+    {
+      "text": "four months 999,000",
+      "start": 21.963,
+      "end": 24.042
+    },
+    {
+      "text": "pixels were gone",
+      "start": 24.054,
+      "end": 24.953
+    },
+    {
+      "text": "Then he auctioned",
+      "start": 25.783,
+      "end": 26.367
+    },
+    {
+      "text": "the final one",
+      "start": 26.39,
+      "end": 27.021
+    },
+    {
+      "text": "thousand pixels on",
+      "start": 27.044,
+      "end": 27.956
+    },
+    {
+      "text": "eBay triggering a",
+      "start": 27.979,
+      "end": 29.03
+    },
+    {
+      "text": "bidding war that",
+      "start": 29.042,
+      "end": 29.65
+    },
+    {
+      "text": "hit thirty-eight thousand",
+      "start": 29.661,
+      "end": 30.689
+    },
+    {
+      "text": "dollars",
+      "start": 30.713,
+      "end": 31.157
+    },
+    {
+      "text": "Total revenue",
+      "start": 31.986,
+      "end": 32.745
+    },
+    {
+      "text": "one million thirty-seven",
+      "start": 33.026,
+      "end": 34.135
+    },
+    {
+      "text": "thousand dollars",
+      "start": 34.159,
+      "end": 34.977
+    },
+    {
+      "text": "From a single",
+      "start": 35.794,
+      "end": 36.484
+    },
+    {
+      "text": "webpage",
+      "start": 36.507,
+      "end": 37.138
+    }
+  ],
+  "words": [
+    {
+      "word": "In 2005",
+      "start": 0.097,
+      "end": 1.055
+    },
+    {
+      "word": "a",
+      "start": 1.253,
+      "end": 1.312
+    },
+    {
+      "word": "broke",
+      "start": 1.323,
+      "end": 1.522
+    },
+    {
+      "word": "21-year-old",
+      "start": 1.534,
+      "end": 2.34
+    },
+    {
+      "word": "student",
+      "start": 2.363,
+      "end": 2.737
+    },
+    {
+      "word": "made",
+      "start": 2.76,
+      "end": 2.936
+    },
+    {
+      "word": "over",
+      "start": 2.959,
+      "end": 3.169
+    },
+    {
+      "word": "one",
+      "start": 3.193,
+      "end": 3.379
+    },
+    {
+      "word": "million",
+      "start": 3.391,
+      "end": 3.707
+    },
+    {
+      "word": "dollars",
+      "start": 3.73,
+      "end": 4.104
+    },
+    {
+      "word": "selling",
+      "start": 4.127,
+      "end": 4.407
+    },
+    {
+      "word": "blank",
+      "start": 4.419,
+      "end": 4.664
+    },
+    {
+      "word": "squares",
+      "start": 4.676,
+      "end": 5.073
+    },
+    {
+      "word": "on",
+      "start": 5.097,
+      "end": 5.19
+    },
+    {
+      "word": "a",
+      "start": 5.214,
+      "end": 5.26
+    },
+    {
+      "word": "single",
+      "start": 5.284,
+      "end": 5.587
+    },
+    {
+      "word": "webpage",
+      "start": 5.599,
+      "end": 6.207
+    },
+    {
+      "word": "Alex",
+      "start": 7.021,
+      "end": 7.371
+    },
+    {
+      "word": "Tew",
+      "start": 7.395,
+      "end": 7.547
+    },
+    {
+      "word": "needed",
+      "start": 7.57,
+      "end": 7.839
+    },
+    {
+      "word": "tuition",
+      "start": 7.862,
+      "end": 8.236
+    },
+    {
+      "word": "money",
+      "start": 8.259,
+      "end": 8.516
+    },
+    {
+      "word": "so",
+      "start": 8.738,
+      "end": 8.843
+    },
+    {
+      "word": "he",
+      "start": 8.855,
+      "end": 8.96
+    },
+    {
+      "word": "built",
+      "start": 8.984,
+      "end": 9.194
+    },
+    {
+      "word": "a",
+      "start": 9.217,
+      "end": 9.276
+    },
+    {
+      "word": "one-thousand",
+      "start": 9.299,
+      "end": 9.86
+    },
+    {
+      "word": "by",
+      "start": 9.871,
+      "end": 9.988
+    },
+    {
+      "word": "one-thousand",
+      "start": 10.012,
+      "end": 10.619
+    },
+    {
+      "word": "pixel",
+      "start": 10.631,
+      "end": 10.958
+    },
+    {
+      "word": "grid",
+      "start": 10.97,
+      "end": 11.308
+    },
+    {
+      "word": "He",
+      "start": 12.126,
+      "end": 12.266
+    },
+    {
+      "word": "sold",
+      "start": 12.278,
+      "end": 12.547
+    },
+    {
+      "word": "each",
+      "start": 12.57,
+      "end": 12.699
+    },
+    {
+      "word": "pixel",
+      "start": 12.722,
+      "end": 13.084
+    },
+    {
+      "word": "for",
+      "start": 13.107,
+      "end": 13.259
+    },
+    {
+      "word": "one",
+      "start": 13.283,
+      "end": 13.47
+    },
+    {
+      "word": "dollar",
+      "start": 13.493,
+      "end": 13.832
+    },
+    {
+      "word": "in",
+      "start": 13.855,
+      "end": 13.949
+    },
+    {
+      "word": "tiny",
+      "start": 13.972,
+      "end": 14.252
+    },
+    {
+      "word": "ten-by-ten",
+      "start": 14.276,
+      "end": 14.871
+    },
+    {
+      "word": "blocks",
+      "start": 14.883,
+      "end": 15.315
+    },
+    {
+      "word": "Early",
+      "start": 16.122,
+      "end": 16.402
+    },
+    {
+      "word": "buyers",
+      "start": 16.414,
+      "end": 16.764
+    },
+    {
+      "word": "snapped",
+      "start": 16.787,
+      "end": 17.091
+    },
+    {
+      "word": "up",
+      "start": 17.114,
+      "end": 17.22
+    },
+    {
+      "word": "spaces",
+      "start": 17.243,
+      "end": 17.64
+    },
+    {
+      "word": "for",
+      "start": 17.664,
+      "end": 17.804
+    },
+    {
+      "word": "logos",
+      "start": 17.827,
+      "end": 18.201
+    },
+    {
+      "word": "and",
+      "start": 18.224,
+      "end": 18.306
+    },
+    {
+      "word": "links",
+      "start": 18.329,
+      "end": 18.738
+    },
+    {
+      "word": "Media",
+      "start": 19.544,
+      "end": 19.918
+    },
+    {
+      "word": "picked",
+      "start": 19.942,
+      "end": 20.128
+    },
+    {
+      "word": "it",
+      "start": 20.152,
+      "end": 20.222
+    },
+    {
+      "word": "up",
+      "start": 20.245,
+      "end": 20.421
+    },
+    {
+      "word": "brands",
+      "start": 20.572,
+      "end": 20.888
+    },
+    {
+      "word": "rushed",
+      "start": 20.911,
+      "end": 21.192
+    },
+    {
+      "word": "in",
+      "start": 21.215,
+      "end": 21.39
+    },
+    {
+      "word": "and",
+      "start": 21.554,
+      "end": 21.659
+    },
+    {
+      "word": "within",
+      "start": 21.682,
+      "end": 21.939
+    },
+    {
+      "word": "four",
+      "start": 21.963,
+      "end": 22.173
+    },
+    {
+      "word": "months",
+      "start": 22.185,
+      "end": 22.512
+    },
+    {
+      "word": "999,000",
+      "start": 22.628,
+      "end": 24.042
+    },
+    {
+      "word": "pixels",
+      "start": 24.054,
+      "end": 24.428
+    },
+    {
+      "word": "were",
+      "start": 24.451,
+      "end": 24.579
+    },
+    {
+      "word": "gone",
+      "start": 24.603,
+      "end": 24.953
+    },
+    {
+      "word": "Then",
+      "start": 25.783,
+      "end": 25.946
+    },
+    {
+      "word": "he",
+      "start": 25.958,
+      "end": 26.051
+    },
+    {
+      "word": "auctioned",
+      "start": 26.075,
+      "end": 26.367
+    },
+    {
+      "word": "the",
+      "start": 26.39,
+      "end": 26.472
+    },
+    {
+      "word": "final",
+      "start": 26.484,
+      "end": 26.822
+    },
+    {
+      "word": "one",
+      "start": 26.846,
+      "end": 27.021
+    },
+    {
+      "word": "thousand",
+      "start": 27.044,
+      "end": 27.418
+    },
+    {
+      "word": "pixels",
+      "start": 27.43,
+      "end": 27.827
+    },
+    {
+      "word": "on",
+      "start": 27.85,
+      "end": 27.956
+    },
+    {
+      "word": "eBay",
+      "start": 27.979,
+      "end": 28.306
+    },
+    {
+      "word": "triggering",
+      "start": 28.563,
+      "end": 28.96
+    },
+    {
+      "word": "a",
+      "start": 28.972,
+      "end": 29.03
+    },
+    {
+      "word": "bidding",
+      "start": 29.042,
+      "end": 29.334
+    },
+    {
+      "word": "war",
+      "start": 29.346,
+      "end": 29.521
+    },
+    {
+      "word": "that",
+      "start": 29.533,
+      "end": 29.65
+    },
+    {
+      "word": "hit",
+      "start": 29.661,
+      "end": 29.848
+    },
+    {
+      "word": "thirty-eight",
+      "start": 29.872,
+      "end": 30.304
+    },
+    {
+      "word": "thousand",
+      "start": 30.327,
+      "end": 30.689
+    },
+    {
+      "word": "dollars",
+      "start": 30.713,
+      "end": 31.157
+    },
+    {
+      "word": "Total",
+      "start": 31.986,
+      "end": 32.301
+    },
+    {
+      "word": "revenue",
+      "start": 32.325,
+      "end": 32.745
+    },
+    {
+      "word": "one",
+      "start": 33.026,
+      "end": 33.201
+    },
+    {
+      "word": "million",
+      "start": 33.213,
+      "end": 33.54
+    },
+    {
+      "word": "thirty-seven",
+      "start": 33.563,
+      "end": 34.135
+    },
+    {
+      "word": "thousand",
+      "start": 34.159,
+      "end": 34.509
+    },
+    {
+      "word": "dollars",
+      "start": 34.521,
+      "end": 34.977
+    },
+    {
+      "word": "From",
+      "start": 35.794,
+      "end": 36.016
+    },
+    {
+      "word": "a",
+      "start": 36.028,
+      "end": 36.086
+    },
+    {
+      "word": "single",
+      "start": 36.11,
+      "end": 36.484
+    },
+    {
+      "word": "webpage",
+      "start": 36.507,
+      "end": 37.138
+    }
+  ]
+}

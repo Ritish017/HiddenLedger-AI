@@ -1,0 +1,30 @@
+{
+  "voice": "en-US-GuyNeural",
+  "rate": "+7%",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "In 2005, a broke 21-year-old student made over one million dollars selling blank squares on a single webpage."
+    },
+    {
+      "id": "anchor",
+      "text": "Alex Tew needed tuition money, so he built a one-thousand by one-thousand pixel grid."
+    },
+    {
+      "id": "mechanism",
+      "text": "He sold each pixel for one dollar in tiny ten-by-ten blocks. Early buyers snapped up spaces for logos and links."
+    },
+    {
+      "id": "snowball",
+      "text": "Media picked it up, brands rushed in, and within four months, 999,000 pixels were gone."
+    },
+    {
+      "id": "auction",
+      "text": "Then he auctioned the final one thousand pixels on eBay, triggering a bidding war that hit thirty-eight thousand dollars."
+    },
+    {
+      "id": "punchline",
+      "text": "Total revenue: one million thirty-seven thousand dollars. From a single webpage."
+    }
+  ]
+}

@@ -1,0 +1,799 @@
+{
+  "totalDurationSec": 38.5,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 5.65
+    },
+    {
+      "id": "anchor",
+      "start": 5.65,
+      "end": 11.1
+    },
+    {
+      "id": "mechanism",
+      "start": 11.1,
+      "end": 19.35
+    },
+    {
+      "id": "bribe",
+      "start": 19.35,
+      "end": 25.45
+    },
+    {
+      "id": "silence",
+      "start": 25.45,
+      "end": 32.85
+    },
+    {
+      "id": "twist",
+      "start": 32.85,
+      "end": 38.5
+    }
+  ],
+  "pills": [
+    {
+      "text": "In 1925 a con",
+      "start": 0.097,
+      "end": 1.831
+    },
+    {
+      "text": "man walked into",
+      "start": 1.854,
+      "end": 2.491
+    },
+    {
+      "text": "Paris and sold",
+      "start": 2.515,
+      "end": 3.258
+    },
+    {
+      "text": "the Eiffel Tower",
+      "start": 3.281,
+      "end": 4.048
+    },
+    {
+      "text": "for scrap metal",
+      "start": 4.071,
+      "end": 4.873
+    },
+    {
+      "text": "Victor Lustig saw",
+      "start": 5.708,
+      "end": 6.604
+    },
+    {
+      "text": "a newspaper article",
+      "start": 6.627,
+      "end": 7.583
+    },
+    {
+      "text": "saying the tower",
+      "start": 7.606,
+      "end": 8.314
+    },
+    {
+      "text": "was rusting and",
+      "start": 8.337,
+      "end": 8.998
+    },
+    {
+      "text": "costing the city",
+      "start": 9.021,
+      "end": 9.799
+    },
+    {
+      "text": "a fortune",
+      "start": 9.823,
+      "end": 10.318
+    },
+    {
+      "text": "So he forged",
+      "start": 11.144,
+      "end": 11.781
+    },
+    {
+      "text": "government stationery invited",
+      "start": 11.804,
+      "end": 13.455
+    },
+    {
+      "text": "six scrap dealers",
+      "start": 13.479,
+      "end": 14.387
+    },
+    {
+      "text": "to a luxury",
+      "start": 14.41,
+      "end": 15.012
+    },
+    {
+      "text": "hotel",
+      "start": 15.035,
+      "end": 15.448
+    },
+    {
+      "text": "and whispered a",
+      "start": 15.731,
+      "end": 16.262
+    },
+    {
+      "text": "secret Paris wanted",
+      "start": 16.274,
+      "end": 17.465
+    },
+    {
+      "text": "it torn down",
+      "start": 17.488,
+      "end": 18.019
+    },
+    {
+      "text": "quietly",
+      "start": 18.042,
+      "end": 18.585
+    },
+    {
+      "text": "Then he picked",
+      "start": 19.422,
+      "end": 19.929
+    },
+    {
+      "text": "the most insecure",
+      "start": 19.941,
+      "end": 20.778
+    },
+    {
+      "text": "buyer André Poisson",
+      "start": 20.79,
+      "end": 22.075
+    },
+    {
+      "text": "and hinted he",
+      "start": 22.241,
+      "end": 22.748
+    },
+    {
+      "text": "needed a bribe",
+      "start": 22.759,
+      "end": 23.432
+    },
+    {
+      "text": "to guarantee the",
+      "start": 23.455,
+      "end": 24.116
+    },
+    {
+      "text": "contract",
+      "start": 24.127,
+      "end": 24.67
+    },
+    {
+      "text": "Poisson handed over",
+      "start": 25.507,
+      "end": 26.604
+    },
+    {
+      "text": "a suitcase of",
+      "start": 26.627,
+      "end": 27.276
+    },
+    {
+      "text": "cash",
+      "start": 27.3,
+      "end": 27.748
+    },
+    {
+      "text": "When he realized",
+      "start": 28.585,
+      "end": 29.316
+    },
+    {
+      "text": "the truth he",
+      "start": 29.34,
+      "end": 30.059
+    },
+    {
+      "text": "was too humiliated",
+      "start": 30.071,
+      "end": 31.085
+    },
+    {
+      "text": "to call the",
+      "start": 31.108,
+      "end": 31.545
+    },
+    {
+      "text": "police",
+      "start": 31.568,
+      "end": 32.075
+    },
+    {
+      "text": "So a month",
+      "start": 32.889,
+      "end": 33.384
+    },
+    {
+      "text": "later Lustig came",
+      "start": 33.396,
+      "end": 34.469
+    },
+    {
+      "text": "back and tried",
+      "start": 34.481,
+      "end": 35.295
+    },
+    {
+      "text": "to sell the",
+      "start": 35.307,
+      "end": 35.731
+    },
+    {
+      "text": "Eiffel Tower a",
+      "start": 35.743,
+      "end": 36.415
+    },
+    {
+      "text": "second time",
+      "start": 36.439,
+      "end": 37.099
+    }
+  ],
+  "words": [
+    {
+      "word": "In 1925",
+      "start": 0.097,
+      "end": 1.288
+    },
+    {
+      "word": "a",
+      "start": 1.512,
+      "end": 1.571
+    },
+    {
+      "word": "con",
+      "start": 1.595,
+      "end": 1.831
+    },
+    {
+      "word": "man",
+      "start": 1.854,
+      "end": 2.055
+    },
+    {
+      "word": "walked",
+      "start": 2.067,
+      "end": 2.314
+    },
+    {
+      "word": "into",
+      "start": 2.338,
+      "end": 2.491
+    },
+    {
+      "word": "Paris",
+      "start": 2.515,
+      "end": 2.88
+    },
+    {
+      "word": "and",
+      "start": 2.892,
+      "end": 2.998
+    },
+    {
+      "word": "sold",
+      "start": 3.022,
+      "end": 3.258
+    },
+    {
+      "word": "the",
+      "start": 3.281,
+      "end": 3.375
+    },
+    {
+      "word": "Eiffel",
+      "start": 3.387,
+      "end": 3.706
+    },
+    {
+      "word": "Tower",
+      "start": 3.729,
+      "end": 4.048
+    },
+    {
+      "word": "for",
+      "start": 4.071,
+      "end": 4.213
+    },
+    {
+      "word": "scrap",
+      "start": 4.225,
+      "end": 4.519
+    },
+    {
+      "word": "metal",
+      "start": 4.531,
+      "end": 4.873
+    },
+    {
+      "word": "Victor",
+      "start": 5.708,
+      "end": 6.026
+    },
+    {
+      "word": "Lustig",
+      "start": 6.05,
+      "end": 6.392
+    },
+    {
+      "word": "saw",
+      "start": 6.415,
+      "end": 6.604
+    },
+    {
+      "word": "a",
+      "start": 6.627,
+      "end": 6.663
+    },
+    {
+      "word": "newspaper",
+      "start": 6.675,
+      "end": 7.193
+    },
+    {
+      "word": "article",
+      "start": 7.217,
+      "end": 7.583
+    },
+    {
+      "word": "saying",
+      "start": 7.606,
+      "end": 7.866
+    },
+    {
+      "word": "the",
+      "start": 7.877,
+      "end": 7.972
+    },
+    {
+      "word": "tower",
+      "start": 7.995,
+      "end": 8.314
+    },
+    {
+      "word": "was",
+      "start": 8.337,
+      "end": 8.502
+    },
+    {
+      "word": "rusting",
+      "start": 8.526,
+      "end": 8.892
+    },
+    {
+      "word": "and",
+      "start": 8.903,
+      "end": 8.998
+    },
+    {
+      "word": "costing",
+      "start": 9.021,
+      "end": 9.41
+    },
+    {
+      "word": "the",
+      "start": 9.422,
+      "end": 9.516
+    },
+    {
+      "word": "city",
+      "start": 9.54,
+      "end": 9.799
+    },
+    {
+      "word": "a",
+      "start": 9.823,
+      "end": 9.882
+    },
+    {
+      "word": "fortune",
+      "start": 9.894,
+      "end": 10.318
+    },
+    {
+      "word": "So",
+      "start": 11.144,
+      "end": 11.321
+    },
+    {
+      "word": "he",
+      "start": 11.344,
+      "end": 11.427
+    },
+    {
+      "word": "forged",
+      "start": 11.45,
+      "end": 11.781
+    },
+    {
+      "word": "government",
+      "start": 11.804,
+      "end": 12.193
+    },
+    {
+      "word": "stationery",
+      "start": 12.217,
+      "end": 12.818
+    },
+    {
+      "word": "invited",
+      "start": 13.031,
+      "end": 13.455
+    },
+    {
+      "word": "six",
+      "start": 13.479,
+      "end": 13.715
+    },
+    {
+      "word": "scrap",
+      "start": 13.726,
+      "end": 14.021
+    },
+    {
+      "word": "dealers",
+      "start": 14.033,
+      "end": 14.387
+    },
+    {
+      "word": "to",
+      "start": 14.41,
+      "end": 14.517
+    },
+    {
+      "word": "a",
+      "start": 14.54,
+      "end": 14.599
+    },
+    {
+      "word": "luxury",
+      "start": 14.623,
+      "end": 15.012
+    },
+    {
+      "word": "hotel",
+      "start": 15.035,
+      "end": 15.448
+    },
+    {
+      "word": "and",
+      "start": 15.731,
+      "end": 15.825
+    },
+    {
+      "word": "whispered",
+      "start": 15.849,
+      "end": 16.191
+    },
+    {
+      "word": "a",
+      "start": 16.215,
+      "end": 16.262
+    },
+    {
+      "word": "secret",
+      "start": 16.274,
+      "end": 16.639
+    },
+    {
+      "word": "Paris",
+      "start": 16.84,
+      "end": 17.182
+    },
+    {
+      "word": "wanted",
+      "start": 17.205,
+      "end": 17.465
+    },
+    {
+      "word": "it",
+      "start": 17.488,
+      "end": 17.583
+    },
+    {
+      "word": "torn",
+      "start": 17.606,
+      "end": 17.807
+    },
+    {
+      "word": "down",
+      "start": 17.83,
+      "end": 18.019
+    },
+    {
+      "word": "quietly",
+      "start": 18.042,
+      "end": 18.585
+    },
+    {
+      "word": "Then",
+      "start": 19.422,
+      "end": 19.599
+    },
+    {
+      "word": "he",
+      "start": 19.611,
+      "end": 19.705
+    },
+    {
+      "word": "picked",
+      "start": 19.729,
+      "end": 19.929
+    },
+    {
+      "word": "the",
+      "start": 19.941,
+      "end": 20.012
+    },
+    {
+      "word": "most",
+      "start": 20.024,
+      "end": 20.271
+    },
+    {
+      "word": "insecure",
+      "start": 20.295,
+      "end": 20.778
+    },
+    {
+      "word": "buyer",
+      "start": 20.79,
+      "end": 21.12
+    },
+    {
+      "word": "André",
+      "start": 21.285,
+      "end": 21.58
+    },
+    {
+      "word": "Poisson",
+      "start": 21.592,
+      "end": 22.075
+    },
+    {
+      "word": "and",
+      "start": 22.241,
+      "end": 22.347
+    },
+    {
+      "word": "hinted",
+      "start": 22.37,
+      "end": 22.653
+    },
+    {
+      "word": "he",
+      "start": 22.665,
+      "end": 22.748
+    },
+    {
+      "word": "needed",
+      "start": 22.759,
+      "end": 23.031
+    },
+    {
+      "word": "a",
+      "start": 23.054,
+      "end": 23.113
+    },
+    {
+      "word": "bribe",
+      "start": 23.125,
+      "end": 23.432
+    },
+    {
+      "word": "to",
+      "start": 23.455,
+      "end": 23.561
+    },
+    {
+      "word": "guarantee",
+      "start": 23.585,
+      "end": 23.998
+    },
+    {
+      "word": "the",
+      "start": 24.021,
+      "end": 24.116
+    },
+    {
+      "word": "contract",
+      "start": 24.127,
+      "end": 24.67
+    },
+    {
+      "word": "Poisson",
+      "start": 25.507,
+      "end": 25.991
+    },
+    {
+      "word": "handed",
+      "start": 26.014,
+      "end": 26.356
+    },
+    {
+      "word": "over",
+      "start": 26.38,
+      "end": 26.604
+    },
+    {
+      "word": "a",
+      "start": 26.627,
+      "end": 26.686
+    },
+    {
+      "word": "suitcase",
+      "start": 26.71,
+      "end": 27.158
+    },
+    {
+      "word": "of",
+      "start": 27.182,
+      "end": 27.276
+    },
+    {
+      "word": "cash",
+      "start": 27.3,
+      "end": 27.748
+    },
+    {
+      "word": "When",
+      "start": 28.585,
+      "end": 28.726
+    },
+    {
+      "word": "he",
+      "start": 28.738,
+      "end": 28.833
+    },
+    {
+      "word": "realized",
+      "start": 28.856,
+      "end": 29.316
+    },
+    {
+      "word": "the",
+      "start": 29.34,
+      "end": 29.41
+    },
+    {
+      "word": "truth",
+      "start": 29.422,
+      "end": 29.776
+    },
+    {
+      "word": "he",
+      "start": 29.965,
+      "end": 30.059
+    },
+    {
+      "word": "was",
+      "start": 30.071,
+      "end": 30.236
+    },
+    {
+      "word": "too",
+      "start": 30.248,
+      "end": 30.401
+    },
+    {
+      "word": "humiliated",
+      "start": 30.413,
+      "end": 31.085
+    },
+    {
+      "word": "to",
+      "start": 31.108,
+      "end": 31.191
+    },
+    {
+      "word": "call",
+      "start": 31.215,
+      "end": 31.415
+    },
+    {
+      "word": "the",
+      "start": 31.439,
+      "end": 31.545
+    },
+    {
+      "word": "police",
+      "start": 31.568,
+      "end": 32.075
+    },
+    {
+      "word": "So",
+      "start": 32.889,
+      "end": 33.101
+    },
+    {
+      "word": "a",
+      "start": 33.125,
+      "end": 33.16
+    },
+    {
+      "word": "month",
+      "start": 33.172,
+      "end": 33.384
+    },
+    {
+      "word": "later",
+      "start": 33.396,
+      "end": 33.738
+    },
+    {
+      "word": "Lustig",
+      "start": 33.903,
+      "end": 34.233
+    },
+    {
+      "word": "came",
+      "start": 34.257,
+      "end": 34.469
+    },
+    {
+      "word": "back",
+      "start": 34.481,
+      "end": 34.776
+    },
+    {
+      "word": "and",
+      "start": 34.988,
+      "end": 35.059
+    },
+    {
+      "word": "tried",
+      "start": 35.083,
+      "end": 35.295
+    },
+    {
+      "word": "to",
+      "start": 35.307,
+      "end": 35.366
+    },
+    {
+      "word": "sell",
+      "start": 35.389,
+      "end": 35.613
+    },
+    {
+      "word": "the",
+      "start": 35.625,
+      "end": 35.731
+    },
+    {
+      "word": "Eiffel",
+      "start": 35.743,
+      "end": 36.049
+    },
+    {
+      "word": "Tower",
+      "start": 36.073,
+      "end": 36.344
+    },
+    {
+      "word": "a",
+      "start": 36.368,
+      "end": 36.415
+    },
+    {
+      "word": "second",
+      "start": 36.439,
+      "end": 36.757
+    },
+    {
+      "word": "time",
+      "start": 36.781,
+      "end": 37.099
+    }
+  ]
+}

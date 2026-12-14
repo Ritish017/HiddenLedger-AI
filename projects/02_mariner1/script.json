@@ -1,0 +1,30 @@
+{
+  "voice": "en-US-GuyNeural",
+  "rate": "+6%",
+  "beats": [
+    {
+      "id": "hook",
+      "text": "In 1962, NASA blew up an eighteen-million-dollar rocket because of a single missing symbol."
+    },
+    {
+      "id": "anchor",
+      "text": "Mariner One was built to reach Venus. Just 293 seconds after liftoff, it violently veered off course."
+    },
+    {
+      "id": "mechanism",
+      "text": "To save nearby shipping lanes, the safety officer hit self-destruct. Newspapers blamed a missing hyphen."
+    },
+    {
+      "id": "reality",
+      "text": "But the real culprit was an overbar, a tiny line above a letter telling the computer to smooth radar noise."
+    },
+    {
+      "id": "payoff",
+      "text": "Without that bar, the rocket panicked at every tiny flicker and tore itself into a hundred-eighty-million-dollar fireball."
+    },
+    {
+      "id": "twist",
+      "text": "One handwritten line forgotten in translation. Still the most expensive typo in history."
+    }
+  ]
+}

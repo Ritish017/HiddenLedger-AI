@@ -1,0 +1,684 @@
+{
+  "totalDurationSec": 40.5,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 5.55
+    },
+    {
+      "id": "anchor",
+      "start": 5.55,
+      "end": 13.3
+    },
+    {
+      "id": "mechanism",
+      "start": 13.3,
+      "end": 20.4
+    },
+    {
+      "id": "reality",
+      "start": 20.4,
+      "end": 26.67
+    },
+    {
+      "id": "payoff",
+      "start": 26.67,
+      "end": 33.2
+    },
+    {
+      "id": "twist",
+      "start": 33.2,
+      "end": 40.5
+    }
+  ],
+  "pills": [
+    {
+      "text": "In 1962 NASA blew",
+      "start": 0.097,
+      "end": 2.031
+    },
+    {
+      "text": "up an eighteen-million-dollar",
+      "start": 2.055,
+      "end": 3.293
+    },
+    {
+      "text": "rocket because of",
+      "start": 3.317,
+      "end": 4.036
+    },
+    {
+      "text": "a single missing",
+      "start": 4.048,
+      "end": 4.708
+    },
+    {
+      "text": "symbol",
+      "start": 4.72,
+      "end": 5.121
+    },
+    {
+      "text": "Mariner One was",
+      "start": 5.943,
+      "end": 6.828
+    },
+    {
+      "text": "built to reach",
+      "start": 6.851,
+      "end": 7.417
+    },
+    {
+      "text": "Venus",
+      "start": 7.441,
+      "end": 7.936
+    },
+    {
+      "text": "Just 293 seconds after",
+      "start": 8.762,
+      "end": 10.743
+    },
+    {
+      "text": "liftoff it violently",
+      "start": 10.767,
+      "end": 12.04
+    },
+    {
+      "text": "veered off course",
+      "start": 12.064,
+      "end": 12.901
+    },
+    {
+      "text": "To save nearby",
+      "start": 13.726,
+      "end": 14.434
+    },
+    {
+      "text": "shipping lanes the",
+      "start": 14.458,
+      "end": 15.483
+    },
+    {
+      "text": "safety officer hit",
+      "start": 15.495,
+      "end": 16.462
+    },
+    {
+      "text": "self-destruct",
+      "start": 16.486,
+      "end": 17.288
+    },
+    {
+      "text": "Newspapers blamed a",
+      "start": 18.125,
+      "end": 19.21
+    },
+    {
+      "text": "missing hyphen",
+      "start": 19.233,
+      "end": 19.988
+    },
+    {
+      "text": "But the real",
+      "start": 20.814,
+      "end": 21.344
+    },
+    {
+      "text": "culprit was an",
+      "start": 21.368,
+      "end": 22.064
+    },
+    {
+      "text": "overbar a tiny",
+      "start": 22.087,
+      "end": 23.243
+    },
+    {
+      "text": "line above a",
+      "start": 23.267,
+      "end": 23.774
+    },
+    {
+      "text": "letter telling the",
+      "start": 23.797,
+      "end": 24.505
+    },
+    {
+      "text": "computer to smooth",
+      "start": 24.528,
+      "end": 25.46
+    },
+    {
+      "text": "radar noise",
+      "start": 25.483,
+      "end": 26.262
+    },
+    {
+      "text": "Without that bar",
+      "start": 27.087,
+      "end": 27.972
+    },
+    {
+      "text": "the rocket panicked",
+      "start": 28.137,
+      "end": 28.974
+    },
+    {
+      "text": "at every tiny",
+      "start": 28.998,
+      "end": 29.646
+    },
+    {
+      "text": "flicker and tore",
+      "start": 29.67,
+      "end": 30.342
+    },
+    {
+      "text": "itself into a",
+      "start": 30.366,
+      "end": 30.991
+    },
+    {
+      "text": "hundred-eighty-million-dollar fireball",
+      "start": 31.002,
+      "end": 32.795
+    },
+    {
+      "text": "One handwritten line",
+      "start": 33.62,
+      "end": 34.646
+    },
+    {
+      "text": "forgotten in translation",
+      "start": 34.658,
+      "end": 35.991
+    },
+    {
+      "text": "Still the most",
+      "start": 36.816,
+      "end": 37.524
+    },
+    {
+      "text": "expensive typo in",
+      "start": 37.547,
+      "end": 38.585
+    },
+    {
+      "text": "history",
+      "start": 38.608,
+      "end": 39.092
+    }
+  ],
+  "words": [
+    {
+      "word": "In 1962",
+      "start": 0.097,
+      "end": 1.288
+    },
+    {
+      "word": "NASA",
+      "start": 1.5,
+      "end": 1.807
+    },
+    {
+      "word": "blew",
+      "start": 1.819,
+      "end": 2.031
+    },
+    {
+      "word": "up",
+      "start": 2.055,
+      "end": 2.161
+    },
+    {
+      "word": "an",
+      "start": 2.173,
+      "end": 2.291
+    },
+    {
+      "word": "eighteen-million-dollar",
+      "start": 2.314,
+      "end": 3.293
+    },
+    {
+      "word": "rocket",
+      "start": 3.317,
+      "end": 3.635
+    },
+    {
+      "word": "because",
+      "start": 3.659,
+      "end": 3.953
+    },
+    {
+      "word": "of",
+      "start": 3.977,
+      "end": 4.036
+    },
+    {
+      "word": "a",
+      "start": 4.048,
+      "end": 4.107
+    },
+    {
+      "word": "single",
+      "start": 4.118,
+      "end": 4.413
+    },
+    {
+      "word": "missing",
+      "start": 4.425,
+      "end": 4.708
+    },
+    {
+      "word": "symbol",
+      "start": 4.72,
+      "end": 5.121
+    },
+    {
+      "word": "Mariner",
+      "start": 5.943,
+      "end": 6.415
+    },
+    {
+      "word": "One",
+      "start": 6.439,
+      "end": 6.627
+    },
+    {
+      "word": "was",
+      "start": 6.651,
+      "end": 6.828
+    },
+    {
+      "word": "built",
+      "start": 6.851,
+      "end": 7.075
+    },
+    {
+      "word": "to",
+      "start": 7.099,
+      "end": 7.205
+    },
+    {
+      "word": "reach",
+      "start": 7.229,
+      "end": 7.417
+    },
+    {
+      "word": "Venus",
+      "start": 7.441,
+      "end": 7.936
+    },
+    {
+      "word": "Just",
+      "start": 8.762,
+      "end": 9.009
+    },
+    {
+      "word": "293 seconds",
+      "start": 9.033,
+      "end": 10.46
+    },
+    {
+      "word": "after",
+      "start": 10.483,
+      "end": 10.743
+    },
+    {
+      "word": "liftoff",
+      "start": 10.767,
+      "end": 11.203
+    },
+    {
+      "word": "it",
+      "start": 11.415,
+      "end": 11.509
+    },
+    {
+      "word": "violently",
+      "start": 11.533,
+      "end": 12.04
+    },
+    {
+      "word": "veered",
+      "start": 12.064,
+      "end": 12.299
+    },
+    {
+      "word": "off",
+      "start": 12.323,
+      "end": 12.465
+    },
+    {
+      "word": "course",
+      "start": 12.488,
+      "end": 12.901
+    },
+    {
+      "word": "To",
+      "start": 13.726,
+      "end": 13.833
+    },
+    {
+      "word": "save",
+      "start": 13.844,
+      "end": 14.104
+    },
+    {
+      "word": "nearby",
+      "start": 14.116,
+      "end": 14.434
+    },
+    {
+      "word": "shipping",
+      "start": 14.458,
+      "end": 14.811
+    },
+    {
+      "word": "lanes",
+      "start": 14.823,
+      "end": 15.177
+    },
+    {
+      "word": "the",
+      "start": 15.366,
+      "end": 15.483
+    },
+    {
+      "word": "safety",
+      "start": 15.495,
+      "end": 15.884
+    },
+    {
+      "word": "officer",
+      "start": 15.908,
+      "end": 16.285
+    },
+    {
+      "word": "hit",
+      "start": 16.309,
+      "end": 16.462
+    },
+    {
+      "word": "self-destruct",
+      "start": 16.486,
+      "end": 17.288
+    },
+    {
+      "word": "Newspapers",
+      "start": 18.125,
+      "end": 18.809
+    },
+    {
+      "word": "blamed",
+      "start": 18.833,
+      "end": 19.151
+    },
+    {
+      "word": "a",
+      "start": 19.163,
+      "end": 19.21
+    },
+    {
+      "word": "missing",
+      "start": 19.233,
+      "end": 19.528
+    },
+    {
+      "word": "hyphen",
+      "start": 19.552,
+      "end": 19.988
+    },
+    {
+      "word": "But",
+      "start": 20.814,
+      "end": 20.979
+    },
+    {
+      "word": "the",
+      "start": 21.002,
+      "end": 21.097
+    },
+    {
+      "word": "real",
+      "start": 21.12,
+      "end": 21.344
+    },
+    {
+      "word": "culprit",
+      "start": 21.368,
+      "end": 21.769
+    },
+    {
+      "word": "was",
+      "start": 21.792,
+      "end": 21.946
+    },
+    {
+      "word": "an",
+      "start": 21.969,
+      "end": 22.064
+    },
+    {
+      "word": "overbar",
+      "start": 22.087,
+      "end": 22.618
+    },
+    {
+      "word": "a",
+      "start": 22.842,
+      "end": 22.901
+    },
+    {
+      "word": "tiny",
+      "start": 22.925,
+      "end": 23.243
+    },
+    {
+      "word": "line",
+      "start": 23.267,
+      "end": 23.455
+    },
+    {
+      "word": "above",
+      "start": 23.479,
+      "end": 23.703
+    },
+    {
+      "word": "a",
+      "start": 23.715,
+      "end": 23.774
+    },
+    {
+      "word": "letter",
+      "start": 23.797,
+      "end": 24.08
+    },
+    {
+      "word": "telling",
+      "start": 24.104,
+      "end": 24.387
+    },
+    {
+      "word": "the",
+      "start": 24.41,
+      "end": 24.505
+    },
+    {
+      "word": "computer",
+      "start": 24.528,
+      "end": 24.988
+    },
+    {
+      "word": "to",
+      "start": 25.012,
+      "end": 25.118
+    },
+    {
+      "word": "smooth",
+      "start": 25.13,
+      "end": 25.46
+    },
+    {
+      "word": "radar",
+      "start": 25.483,
+      "end": 25.814
+    },
+    {
+      "word": "noise",
+      "start": 25.837,
+      "end": 26.262
+    },
+    {
+      "word": "Without",
+      "start": 27.087,
+      "end": 27.441
+    },
+    {
+      "word": "that",
+      "start": 27.465,
+      "end": 27.653
+    },
+    {
+      "word": "bar",
+      "start": 27.677,
+      "end": 27.972
+    },
+    {
+      "word": "the",
+      "start": 28.137,
+      "end": 28.243
+    },
+    {
+      "word": "rocket",
+      "start": 28.267,
+      "end": 28.608
+    },
+    {
+      "word": "panicked",
+      "start": 28.632,
+      "end": 28.974
+    },
+    {
+      "word": "at",
+      "start": 28.998,
+      "end": 29.092
+    },
+    {
+      "word": "every",
+      "start": 29.116,
+      "end": 29.328
+    },
+    {
+      "word": "tiny",
+      "start": 29.351,
+      "end": 29.646
+    },
+    {
+      "word": "flicker",
+      "start": 29.67,
+      "end": 30.035
+    },
+    {
+      "word": "and",
+      "start": 30.047,
+      "end": 30.13
+    },
+    {
+      "word": "tore",
+      "start": 30.153,
+      "end": 30.342
+    },
+    {
+      "word": "itself",
+      "start": 30.366,
+      "end": 30.731
+    },
+    {
+      "word": "into",
+      "start": 30.743,
+      "end": 30.92
+    },
+    {
+      "word": "a",
+      "start": 30.943,
+      "end": 30.991
+    },
+    {
+      "word": "hundred-eighty-million-dollar",
+      "start": 31.002,
+      "end": 32.158
+    },
+    {
+      "word": "fireball",
+      "start": 32.182,
+      "end": 32.795
+    },
+    {
+      "word": "One",
+      "start": 33.62,
+      "end": 33.891
+    },
+    {
+      "word": "handwritten",
+      "start": 33.915,
+      "end": 34.434
+    },
+    {
+      "word": "line",
+      "start": 34.446,
+      "end": 34.646
+    },
+    {
+      "word": "forgotten",
+      "start": 34.658,
+      "end": 35.153
+    },
+    {
+      "word": "in",
+      "start": 35.165,
+      "end": 35.259
+    },
+    {
+      "word": "translation",
+      "start": 35.283,
+      "end": 35.991
+    },
+    {
+      "word": "Still",
+      "start": 36.816,
+      "end": 37.146
+    },
+    {
+      "word": "the",
+      "start": 37.158,
+      "end": 37.252
+    },
+    {
+      "word": "most",
+      "start": 37.264,
+      "end": 37.524
+    },
+    {
+      "word": "expensive",
+      "start": 37.547,
+      "end": 38.078
+    },
+    {
+      "word": "typo",
+      "start": 38.101,
+      "end": 38.491
+    },
+    {
+      "word": "in",
+      "start": 38.502,
+      "end": 38.585
+    },
+    {
+      "word": "history",
+      "start": 38.608,
+      "end": 39.092
+    }
+  ]
+}

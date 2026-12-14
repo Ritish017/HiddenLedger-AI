@@ -1,0 +1,192 @@
+{
+  "totalDurationSec": 34.807,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 7.256
+    },
+    {
+      "id": "method",
+      "start": 7.256,
+      "end": 15.623
+    },
+    {
+      "id": "crash",
+      "start": 15.623,
+      "end": 23.088
+    },
+    {
+      "id": "arrest",
+      "start": 23.088,
+      "end": 30.542
+    },
+    {
+      "id": "twist",
+      "start": 30.542,
+      "end": 34.807
+    }
+  ],
+  "pills": [
+    {
+      "text": "In 2010 a lone",
+      "start": 0.1,
+      "end": 1.408
+    },
+    {
+      "text": "trader in sweatpants",
+      "start": 1.419,
+      "end": 2.426
+    },
+    {
+      "text": "wiped one trillion",
+      "start": 2.438,
+      "end": 3.399
+    },
+    {
+      "text": "dollars off Wall Street",
+      "start": 3.41,
+      "end": 4.533
+    },
+    {
+      "text": "in thirty-six minutes",
+      "start": 4.544,
+      "end": 5.609
+    },
+    {
+      "text": "from his parents'",
+      "start": 5.621,
+      "end": 6.385
+    },
+    {
+      "text": "bedroom",
+      "start": 6.396,
+      "end": 6.859
+    },
+    {
+      "text": "Working from suburban",
+      "start": 7.654,
+      "end": 8.696
+    },
+    {
+      "text": "West London",
+      "start": 8.707,
+      "end": 9.344
+    },
+    {
+      "text": "Navinder Singh Sarao",
+      "start": 9.599,
+      "end": 10.663
+    },
+    {
+      "text": "modified software to",
+      "start": 10.675,
+      "end": 11.717
+    },
+    {
+      "text": "flood Chicago futures",
+      "start": 11.728,
+      "end": 12.955
+    },
+    {
+      "text": "with fake sell",
+      "start": 12.967,
+      "end": 13.673
+    },
+    {
+      "text": "orders he instantly",
+      "start": 13.684,
+      "end": 14.61
+    },
+    {
+      "text": "canceled",
+      "start": 14.622,
+      "end": 15.224
+    },
+    {
+      "text": "On May sixth",
+      "start": 16.022,
+      "end": 16.809
+    },
+    {
+      "text": "high-frequency algorithms panicked",
+      "start": 17.018,
+      "end": 18.626
+    },
+    {
+      "text": "and triggered the",
+      "start": 18.638,
+      "end": 19.147
+    },
+    {
+      "text": "infamous Flash Crash",
+      "start": 19.159,
+      "end": 20.235
+    },
+    {
+      "text": "plunging the Dow",
+      "start": 20.432,
+      "end": 21.126
+    },
+    {
+      "text": "nearly one thousand",
+      "start": 21.138,
+      "end": 22.203
+    },
+    {
+      "text": "points",
+      "start": 22.214,
+      "end": 22.689
+    },
+    {
+      "text": "Sarao pocketed forty",
+      "start": 23.488,
+      "end": 24.842
+    },
+    {
+      "text": "million dollars and",
+      "start": 24.853,
+      "end": 25.687
+    },
+    {
+      "text": "kept driving a",
+      "start": 25.698,
+      "end": 26.381
+    },
+    {
+      "text": "battered hatchback until",
+      "start": 26.393,
+      "end": 27.446
+    },
+    {
+      "text": "US marshals knocked",
+      "start": 27.457,
+      "end": 28.522
+    },
+    {
+      "text": "on his door",
+      "start": 28.534,
+      "end": 29.055
+    },
+    {
+      "text": "five years later",
+      "start": 29.066,
+      "end": 30.143
+    },
+    {
+      "text": "Global markets shattered",
+      "start": 30.941,
+      "end": 32.099
+    },
+    {
+      "text": "by one computer",
+      "start": 32.11,
+      "end": 32.99
+    },
+    {
+      "text": "in Hounslow",
+      "start": 33.001,
+      "end": 33.707
+    }
+  ]
+}

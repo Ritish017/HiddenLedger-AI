@@ -1,0 +1,88 @@
+{
+  "channel_id": "UC_GfipTQyTphvGANBGOAR8g",
+  "channel_handle": "@HiddenLedgerAI",
+  "banner_uploaded": true,
+  "banner_url": "https://yt3.googleusercontent.com/bgwZGos0BzHINGf4AYHzi2phgx4Y4J4WT8zhk4jS-TTtMpiMezzCWHjMjpgHDpG4wjeWxsfJFw",
+  "scheduled_videos": [
+    {
+      "slot": 1,
+      "video_id": "19GoXQgjh0Y",
+      "url": "https://youtu.be/19GoXQgjh0Y",
+      "file": "01_v9_knight_capital.mp4",
+      "title": "One Untested Checkbox Blew $440M in 45 Minutes",
+      "publish_at": "2026-12-14T18:30:00+05:30"
+    },
+    {
+      "slot": 2,
+      "video_id": "TpQInsgvgPY",
+      "url": "https://youtu.be/TpQInsgvgPY",
+      "file": "02_v3_blockbuster.mp4",
+      "title": "He Tried to Sell His Startup for $50M—They Laughed",
+      "publish_at": "2026-12-14T22:30:00+05:30"
+    },
+    {
+      "slot": 3,
+      "video_id": "Iww436LVxVA",
+      "url": "https://youtu.be/Iww436LVxVA",
+      "file": "03_v4_swift.mp4",
+      "title": "How One Misspelled Word Stopped a $951M Bank Heist",
+      "publish_at": "2026-12-15T04:30:00+05:30"
+    },
+    {
+      "slot": 4,
+      "video_id": "mG2Tg0ttJ3A",
+      "url": "https://youtu.be/mG2Tg0ttJ3A",
+      "file": "04_mariner1_typo_reel.mp4",
+      "title": "A Single Missing Line Vaporized an $18.5M Rocket",
+      "publish_at": "2026-12-15T18:30:00+05:30"
+    },
+    {
+      "slot": 5,
+      "video_id": "glDVmVsR6Xk",
+      "url": "https://youtu.be/glDVmVsR6Xk",
+      "file": "05_v6_barings.mp4",
+      "title": "The Secret Account That Sold a 233-Year-Old Bank for £1",
+      "publish_at": "2026-12-15T22:30:00+05:30"
+    },
+    {
+      "slot": 6,
+      "video_id": "eUmcH0ARRJs",
+      "url": "https://youtu.be/eUmcH0ARRJs",
+      "file": "06_eiffel_heist_reel.mp4",
+      "title": "The Con Artist Who Sold the Eiffel Tower Twice",
+      "publish_at": "2026-12-16T04:30:00+05:30"
+    },
+    {
+      "slot": 7,
+      "video_id": "S4314z1nE2E",
+      "url": "https://youtu.be/S4314z1nE2E",
+      "file": "07_v1_mars.mp4",
+      "title": "Two Teams Used Different Rulers—Then This Crashed",
+      "publish_at": "2026-12-16T18:30:00+05:30"
+    },
+    {
+      "slot": 8,
+      "video_id": "1pvrHqRR-cY",
+      "url": "https://youtu.be/1pvrHqRR-cY",
+      "file": "08_v5_vermeer.mp4",
+      "title": "He Proved His Innocence by Faking a Masterpiece",
+      "publish_at": "2026-12-16T22:30:00+05:30"
+    },
+    {
+      "slot": 9,
+      "video_id": "AiD95tuXPUs",
+      "url": "https://youtu.be/AiD95tuXPUs",
+      "file": "09_million_pixels_reel.mp4",
+      "title": "How a Broke Student Sold 1,000,000 Pixels for $1M",
+      "publish_at": "2026-12-17T04:30:00+05:30"
+    },
+    {
+      "slot": 10,
+      "video_id": "TNVs1oh0tUw",
+      "url": "https://youtu.be/TNVs1oh0tUw",
+      "file": "10_v7_kodak.mp4",
+      "title": "They Secretly Built This in 1975—Then Locked It Up",
+      "publish_at": "2026-12-17T18:30:00+05:30"
+    }
+  ]
+}

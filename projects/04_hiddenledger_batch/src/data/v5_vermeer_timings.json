@@ -1,0 +1,182 @@
+{
+  "totalDurationSec": 30.055,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 6.357
+    },
+    {
+      "id": "forgery",
+      "start": 6.357,
+      "end": 12.851
+    },
+    {
+      "id": "sale",
+      "start": 12.851,
+      "end": 18.358
+    },
+    {
+      "id": "proof",
+      "start": 18.358,
+      "end": 24.206
+    },
+    {
+      "id": "twist",
+      "start": 24.206,
+      "end": 30.055
+    }
+  ],
+  "pills": [
+    {
+      "text": "In 1945 a Dutch",
+      "start": 0.097,
+      "end": 1.779
+    },
+    {
+      "text": "painter faced execution",
+      "start": 1.791,
+      "end": 2.971
+    },
+    {
+      "text": "for treason until",
+      "start": 2.994,
+      "end": 3.718
+    },
+    {
+      "text": "he proved he",
+      "start": 3.742,
+      "end": 4.197
+    },
+    {
+      "text": "had scammed Hermann",
+      "start": 4.221,
+      "end": 5.062
+    },
+    {
+      "text": "Göring with a",
+      "start": 5.085,
+      "end": 5.576
+    },
+    {
+      "text": "fake",
+      "start": 5.599,
+      "end": 5.95
+    },
+    {
+      "text": "Han van Meegeren",
+      "start": 6.764,
+      "end": 7.64
+    },
+    {
+      "text": "baked Bakelite resin",
+      "start": 7.664,
+      "end": 8.68
+    },
+    {
+      "text": "into old canvases",
+      "start": 8.703,
+      "end": 9.65
+    },
+    {
+      "text": "mimicking three-hundred-year-old cracks",
+      "start": 9.871,
+      "end": 11.46
+    },
+    {
+      "text": "to forge Vermeers",
+      "start": 11.484,
+      "end": 12.442
+    },
+    {
+      "text": "Nazi commander Hermann",
+      "start": 13.259,
+      "end": 14.463
+    },
+    {
+      "text": "Göring paid a",
+      "start": 14.486,
+      "end": 15.058
+    },
+    {
+      "text": "fortune for one",
+      "start": 15.07,
+      "end": 15.853
+    },
+    {
+      "text": "hiding it inside",
+      "start": 16.11,
+      "end": 16.846
+    },
+    {
+      "text": "an Austrian salt",
+      "start": 16.857,
+      "end": 17.64
+    },
+    {
+      "text": "mine",
+      "start": 17.652,
+      "end": 17.944
+    },
+    {
+      "text": "Arrested for selling",
+      "start": 18.773,
+      "end": 19.708
+    },
+    {
+      "text": "national treasure",
+      "start": 19.731,
+      "end": 20.479
+    },
+    {
+      "text": "Van Meegeren painted",
+      "start": 20.748,
+      "end": 21.741
+    },
+    {
+      "text": "a new Vermeer",
+      "start": 21.764,
+      "end": 22.465
+    },
+    {
+      "text": "under guard to",
+      "start": 22.477,
+      "end": 23.072
+    },
+    {
+      "text": "prove his guilt",
+      "start": 23.096,
+      "end": 23.797
+    },
+    {
+      "text": "The death charge",
+      "start": 24.614,
+      "end": 25.245
+    },
+    {
+      "text": "vanished and the",
+      "start": 25.269,
+      "end": 26.051
+    },
+    {
+      "text": "con man who",
+      "start": 26.075,
+      "end": 26.671
+    },
+    {
+      "text": "swindled the Nazis",
+      "start": 26.694,
+      "end": 27.64
+    },
+    {
+      "text": "became a national",
+      "start": 27.664,
+      "end": 28.446
+    },
+    {
+      "text": "hero",
+      "start": 28.47,
+      "end": 28.855
+    }
+  ]
+}

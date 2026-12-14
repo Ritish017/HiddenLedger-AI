@@ -1,0 +1,157 @@
+{
+  "totalDurationSec": 29.962,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 11.524
+    },
+    {
+      "id": "launch",
+      "start": 11.524,
+      "end": 15.736
+    },
+    {
+      "id": "error",
+      "start": 15.736,
+      "end": 18.878
+    },
+    {
+      "id": "impact",
+      "start": 18.878,
+      "end": 24.667
+    },
+    {
+      "id": "twist",
+      "start": 24.667,
+      "end": 29.962
+    }
+  ],
+  "pills": [
+    {
+      "text": "In 1999 NASA lost",
+      "start": 0.097,
+      "end": 1.896
+    },
+    {
+      "text": "a 125-million-dollar Mars",
+      "start": 1.919,
+      "end": 3.87
+    },
+    {
+      "text": "spacecraft because two",
+      "start": 3.893,
+      "end": 4.957
+    },
+    {
+      "text": "teams used different",
+      "start": 4.98,
+      "end": 5.868
+    },
+    {
+      "text": "rulers",
+      "start": 5.879,
+      "end": 6.312
+    },
+    {
+      "text": "After a nine-month",
+      "start": 7.126,
+      "end": 7.967
+    },
+    {
+      "text": "journey to Mars",
+      "start": 7.991,
+      "end": 8.785
+    },
+    {
+      "text": "the Climate Orbiter",
+      "start": 8.984,
+      "end": 9.86
+    },
+    {
+      "text": "approached its final",
+      "start": 9.883,
+      "end": 10.748
+    },
+    {
+      "text": "orbit",
+      "start": 10.771,
+      "end": 11.11
+    },
+    {
+      "text": "Lockheed Martin's software",
+      "start": 11.939,
+      "end": 13.259
+    },
+    {
+      "text": "sent thruster data",
+      "start": 13.283,
+      "end": 14.229
+    },
+    {
+      "text": "in imperial pounds",
+      "start": 14.241,
+      "end": 15.327
+    },
+    {
+      "text": "NASA's computer expected",
+      "start": 16.145,
+      "end": 17.605
+    },
+    {
+      "text": "metric newtons",
+      "start": 17.628,
+      "end": 18.47
+    },
+    {
+      "text": "Off by a",
+      "start": 19.287,
+      "end": 19.778
+    },
+    {
+      "text": "factor of four",
+      "start": 19.801,
+      "end": 20.549
+    },
+    {
+      "text": "the probe plunged",
+      "start": 20.759,
+      "end": 21.484
+    },
+    {
+      "text": "to fifty-seven kilometers",
+      "start": 21.507,
+      "end": 22.804
+    },
+    {
+      "text": "and burned up",
+      "start": 22.827,
+      "end": 23.329
+    },
+    {
+      "text": "in the Martian",
+      "start": 23.353,
+      "end": 23.855
+    },
+    {
+      "text": "sky",
+      "start": 23.878,
+      "end": 24.252
+    },
+    {
+      "text": "A 125-million-dollar mission",
+      "start": 25.082,
+      "end": 27.208
+    },
+    {
+      "text": "erased by a",
+      "start": 27.231,
+      "end": 27.827
+    },
+    {
+      "text": "unit conversion",
+      "start": 27.85,
+      "end": 28.762
+    }
+  ]
+}

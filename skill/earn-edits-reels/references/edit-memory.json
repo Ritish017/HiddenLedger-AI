@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "antiRepetitionWindow": 2,
+  "edits": [
+    {
+      "id": "reel-001-eiffel-heist",
+      "date": "2026-12-10",
+      "title": "The Man Who Sold the Eiffel Tower Twice (1925)",
+      "visualWorld": "retro-editorial-gallery",
+      "openingHook": "concentric_waves_polaroid_stamp",
+      "colorPalette": ["#B91C1C", "#F5EFE6", "#121316", "#12382B", "#FACC15"],
+      "cameraGrammar": ["slow_z_push", "gallery_pan", "cutting_mat_clipboard", "newspaper_desk_spotlight"],
+      "transitionsUsed": ["slide_right", "wipe_bottom", "slide_bottom", "fade", "wipe_left"],
+      "durationSec": 37.94,
+      "aslSeconds": 6.3,
+      "whatWorked": [
+        "Authentic archival photos (lightning Eiffel Tower, 1931 Lustig portrait, Hotel de Crillon, Orient Express) blended seamlessly with AI newspaper desk plate.",
+        "Word-boundary pill subtitles + Anton/Playfair typography + pre-mixed SFX (boom, stamp, click, whoosh) gave strong editorial polish."
+      ],
+      "critique": [
+        "ASL (~6.3s) was too slow: each beat held a single camera setup for 5-8s with only a gentle 1.0->1.09 crawl.",
+        "Missing aggressive crash zooms, whip pans, locked match-cuts, and sub-beat reframes."
+      ]
+    },
+    {
+      "id": "reel-002-mariner1-typo",
+      "date": "2026-12-11",
+      "title": "Mariner 1: The $185M Missing Overbar (1962)",
+      "visualWorld": "retro-editorial-gallery",
+      "openingHook": "concentric_waves_polaroid_stamp",
+      "colorPalette": ["#1E3A8A", "#F5EFE6", "#0B231E", "#12382B", "#EF4444"],
+      "cameraGrammar": ["slow_z_push", "blueprint_grid", "cutting_mat_clipboard", "oscilloscope_odometer", "newspaper_desk_spotlight"],
+      "transitionsUsed": ["slide_right", "wipe_bottom", "slide_bottom", "fade", "wipe_left"],
+      "durationSec": 40.50,
+      "aslSeconds": 6.7,
+      "whatWorked": [
+        "Animated Mariner 1 deviation radar, R-bar vs R comparison, and live red radar flicker waveform communicated the technical failure clearly.",
+        "Audio/video sync hit 40.50s cleanly with zero dropped frames."
+      ],
+      "critique": [
+        "TEMPLATE FATIGUE: Followed the exact same 6-scene layout sequence as reel-001 (concentric waves Polaroid -> card -> clipboard on green mat -> odometer -> same walnut newspaper desk).",
+        "Camera motion remained timid (1.0->1.09 linear crawl) instead of 85%-influence crash zooms, whip pans, Dutch tilts, or 1.5-2.5s micro-cuts."
+      ]
+    },
+    {
+      "id": "reel-003-million-pixels",
+      "date": "2026-12-11",
+      "title": "The Million Dollar Homepage (2005)",
+      "visualWorld": "retro-os-crt-and-saas-grid",
+      "openingHook": "xp_bliss_1px_zoom_out",
+      "colorPalette": ["#2563EB", "#16A34A", "#E5DEC9", "#F8FAFC", "#050507", "#FACC15"],
+      "cameraGrammar": ["zoom_out_slam", "whip_pan_blur", "crash_zoom_url", "dutch_tilt_z_space", "locked_center_match_cut", "2x2_grid_camera_track", "crt_glitch", "monochrome_spotlight"],
+      "transitionsUsed": ["zoom_out_slam", "whip_pan", "crash_zoom", "locked_match_cut", "grid_track", "crt_glitch"],
+      "durationSec": 38.54,
+      "aslSeconds": 1.9,
+      "whatWorked": [
+        "Complete break from reels 001/002: 20 micro-shots (ASL 1.9s) across XP Bliss, Beige CRT, IE6, CAD Alignment Grid, Locked-Center Pixel Ad Match-Cuts, 2x2 Grid Camera Track, Dutch-tilted 2006 eBay UI, Full Mosaic Zoom-Out, and Monochrome Spotlight.",
+        "Visual verification caught and fixed LockedMatchCut startFrame offset (all 6 brands now cycle crisp in center) and reduced crash-zoom exit blur."
+      ],
+      "critique": [
+        "CrashZoomRig exitToScale > 2.0 on wide text cards still slightly crops outer characters in the last 3 frames before cut; keep exitToScale <= 1.55 when text spans >75% width.",
+        "Pure UI/vector scenes look super sharp, though adding 1-2 atmospheric photo/AI plates or 2.5D room depth with gobo lighting will elevate realism even further."
+      ],
+      "nextExperiment": "For reel-004, pioneer '2.5D Room & Vox Map Flythrough' OR 'Dark 3D Caseboard' using real 4-plane ZSpacePlane parallax, gobo venetian-blind lighting, contact shadows, animated dashed map routes, and <=1.55 crash-zoom exits."
+    },
+    {
+      "id": "reel-004-mars-metric",
+      "date": "2026-12-12",
+      "title": "Mars Climate Orbiter: The $125M Unit Mix-Up (1999)",
+      "visualWorld": "2.5d-space-z-planes-and-vox-trajectory",
+      "openingHook": "crash_zoom_mars_plate_125m",
+      "colorPalette": ["#060913", "#EA580C", "#2563EB", "#F5EFE6", "#DC2626"],
+      "cameraGrammar": ["z_space_parallax", "vox_orbital_trajectory", "split_unit_comparison", "whip_pan_telemetry", "burn_up_altitude_drop"],
+      "transitionsUsed": ["crash_zoom", "whip_pan", "telemetry_wipe", "altitude_slam"],
+      "durationSec": 29.96,
+      "aslSeconds": 2.1,
+      "whatWorked": [
+        "World 6 multi-plane ZSpacePlane parallax around mars_orbiter.jpg plus live 150km->57km burn-up curve made the physics intuitive.",
+        "Blur-free CameraRig.tsx kept expo/exponential curves ultra-crisp while cutting render time by >2.5x."
+      ],
+      "critique": [
+        "Could add subtle thruster-plume particle flicker in the final 2 seconds of atmospheric entry."
+      ]
+    },
+    {
+      "id": "reel-005-red-square",
+      "date": "2026-12-12",
+      "title": "Mathias Rust: Teen Who Landed on Red Square (1987)",
+      "visualWorld": "dark-3d-caseboard-and-vox-map",
+      "openingHook": "cessna_silhouette_casefile_stamp",
+      "colorPalette": ["#0B0D12", "#DC2626", "#E5C07B", "#F5EFE6", "#1E293B"],
+      "cameraGrammar": ["caseboard_z_depth", "vox_helsinki_moscow_route", "2x2_grid_camera_track", "dossier_card_slam", "purge_red_stamps"],
+      "transitionsUsed": ["crash_zoom", "whip_pan", "grid_track", "stamp_cut"],
+      "durationSec": 30.32,
+      "aslSeconds": 2.0,
+      "whatWorked": [
+        "Animated Helsinki->Moscow dashed radar route + 2x2 GridCameraTrack across Object 8255, interceptors, and Bolshoy Moskvoretsky Bridge nailed World 3.",
+        "Silhouette Cessna plate + crimson dossier stamps created strong Cold War atmosphere."
+      ],
+      "critique": [
+        "GridCameraTrack 4-quadrant pans are punchy; keep card margins generous so red classification stamps never kiss borders."
+      ]
+    },
+    {
+      "id": "reel-006-blockbuster",
+      "date": "2026-12-12",
+      "title": "Blockbuster Refused to Buy Netflix for $50M (2000)",
+      "visualWorld": "blueprint-paper-vhs-and-match-cuts",
+      "openingHook": "vhs_plate_50m_reject_slam",
+      "colorPalette": ["#0F172A", "#FACC15", "#E11D48", "#F8FAFC", "#1D4ED8"],
+      "cameraGrammar": ["graph_paper_desk", "late_fee_contrast_split", "locked_center_match_cut", "callout_snap_badges", "bankruptcy_stamp_collapse"],
+      "transitionsUsed": ["crash_zoom", "locked_match_cut", "whip_pan", "paper_tear"],
+      "durationSec": 29.69,
+      "aslSeconds": 1.9,
+      "whatWorked": [
+        "Locked-Center 5-era match-cuts (2000 DVD mailer -> 2004 9,000 stores -> 2007 Streaming -> 2010 Bankruptcy -> Netflix Peak) kept viewer eyes locked center.",
+        "Fixing frame clamping (Math.max(0, frame - 361)) resolved premature negative index offset."
+      ],
+      "critique": [
+        "VHS plate + yellow/blue nostalgia contrast hits instantly in the 0-3s feed scroll hook."
+      ]
+    },
+    {
+      "id": "reel-007-swift-heist",
+      "date": "2026-12-12",
+      "title": "The $81M Typo Bank Heist (2016)",
+      "visualWorld": "cyber-swift-terminal-and-forensic-audit",
+      "openingHook": "swift_wire_35_of_35_counter",
+      "colorPalette": ["#030712", "#10B981", "#EF4444", "#FACC15", "#F8FAFC"],
+      "cameraGrammar": ["crt_terminal_cascade", "crash_zoom_typo_highlight", "manila_trail_route", "frozen_vs_lost_split"],
+      "transitionsUsed": ["terminal_glitch", "crash_zoom", "whip_pan", "split_slam"],
+      "durationSec": 31.49,
+      "aslSeconds": 2.0,
+      "whatWorked": [
+        "Live 35/35 wire transfer counter plus brutal red crash-zoom onto 'SHALIKA FANDATION' typo delivers peak forensic clarity.",
+        "Manila casino laundering arc contrasts $870M blocked vs $81M gone cleanly."
+      ],
+      "critique": [
+        "Watch character count on terminal lines at mobile scale so timestamps remain readable without squinting."
+      ]
+    },
+    {
+      "id": "reel-008-fake-vermeer",
+      "date": "2026-12-12",
+      "title": "The Forger Who Conned the Nazis (1945)",
+      "visualWorld": "gallery-spotlight-and-forensic-canvas",
+      "openingHook": "gilded_vermeer_spotlight_zoom",
+      "colorPalette": ["#0A0806", "#D97706", "#F5EFE6", "#991B1B", "#1C1917"],
+      "cameraGrammar": ["spotlight_z_push", "2x2_forgery_lab_grid", "salt_mine_evidence_drop", "courtroom_live_paint_proof"],
+      "transitionsUsed": ["spotlight_cut", "grid_track", "whip_pan", "gavel_slam"],
+      "durationSec": 30.06,
+      "aslSeconds": 2.0,
+      "whatWorked": [
+        "Combining World 5 gallery spotlights over vermeer_fake.jpg with a 2x2 lab chemistry grid (badger brush, Bakelite resin, 2h baking oven) bridged art history and forensic detective pacing.",
+        "1.65M guilders / 1 year prison twist lands hard on beat."
+      ],
+      "critique": [
+        "Good completion of a 5-video distinct-world launch slate; avoid reusing 2x2 grids back-to-back in reel-009."
+      ],
+      "nextExperiment": "For reel-009, explore a single unbroken isometric-cutaway diorama or micro-typography kinetic manifesto without 2x2 grids so the channel stays visually unpredictable."
+    },
+    {
+      "id": "reel-009-v3-distinct-slate",
+      "date": "2026-12-12",
+      "title": "Rebuilt 5-Video Launch Slate (True Theme-Matched Worlds)",
+      "visualWorld": "5-distinct-worlds-non-repeating",
+      "openingHook": "macro_workbench_pullout | airborne_sky_cutaway | sunlit_aisle_dolly | magnates_fire_vault | chiaroscuro_candle_pullback",
+      "colorPalette": ["#0A2463", "#EFE6D5", "#FAF8F5", "#040608", "#120D09"],
+      "cameraGrammar": ["macro_pullout", "cutout_parallax", "newspaper_macro_highlighter", "magnates_ember_dolly", "easel_camera_pin"],
+      "transitionsUsed": ["whip_pan", "paper_match_cut", "spotlight_reveal", "roulette_spin"],
+      "durationSec": 30.0,
+      "aslSeconds": 2.0,
+      "whatWorked": [
+        "Eliminated 100% of shared dark CSS box cards and universal Anton/HighlightPill templates across all 5 Shorts.",
+        "Paired 14 bespoke generated plates + 4 archival/studio plates with 5 completely separate font stacks and 5 distinct subtitle designs (Cyan Mono, Noir Courier, Daylight Yellow Ribbon, Magnates Drop-Shadow Zero-Box, Gilt Museum Placard).",
+        "Modeled Video 4 directly on @MagnatesMedia (69.4K views, -9.3 LUFS intensity, zero-box caps, fire vault embers) and Video 2 on @JohnnyHarris (252K views, archival newsprint yellow highlighter macro pan)."
+      ],
+      "critique": [
+        "Future batches can push audio even further by generating per-scene foley tracks (jet pass, crackling fire, gavel strike) directly into each scene mix rather than reusing one shared beat bed."
+      ],
+      "nextExperiment": "Generate bespoke per-world music beds & foley stems so even with sound-only blind listening, each Short sits at a distinct LUFS/timbre profile."
+    },
+    {
+      "id": "reel-010-barings-88888",
+      "date": "2026-12-13",
+      "title": "Barings Bank Account 88888: £1 Collapse (1995)",
+      "visualWorld": "simex-trading-pit-chalkboard-and-pink-slips",
+      "openingHook": "open_outcry_pit_pan_to_chalk_88888",
+      "colorPalette": ["#14241C", "#FACC15", "#F472B6", "#EF4444", "#FFFFFF"],
+      "cameraGrammar": ["trading_pit_pan", "chalk_spring_slam", "nikkei_crash_line_plot", "pound_coin_macro_dolly"],
+      "transitionsUsed": ["whip_pan_down", "whip_pan_left", "ledger_cut"],
+      "durationSec": 33.87,
+      "aslSeconds": 2.1,
+      "whatWorked": [
+        "en-GB-RyanNeural British narrator + bespoke fast 2.4Hz trading-pit pulse bed (-13 LUFS loudnorm) matched the 1995 London/Singapore atmosphere.",
+        "Pink order-ticket ChalkTicketCaptions + golden open-outcry trading pit + £1 coin macro plate kept zero box repetition."
+      ],
+      "critique": [
+        "Keep Beat 3 crash line annotations minimal so numbers never rush past slower readers."
+      ]
+    },
+    {
+      "id": "reel-011-kodak-1975",
+      "date": "2026-12-13",
+      "title": "Kodak Invented the Digital Camera in 1975 — Then Hid It",
+      "visualWorld": "darkroom-safelight-and-bright-slide-lightbox",
+      "openingHook": "darkroom_safelight_shutter_flash_lightbox",
+      "colorPalette": ["#2B0909", "#FFFBEB", "#EAB308", "#18181B", "#4F46E5"],
+      "cameraGrammar": ["darkroom_push", "shutter_flash_cut", "bright_lightbox_specs", "wooden_desk_highlighter_memo"],
+      "transitionsUsed": ["shutter_flash", "whip_pan_left", "whip_pan_right"],
+      "durationSec": 32.35,
+      "aslSeconds": 2.0,
+      "whatWorked": [
+        "en-US-AndrewNeural warmer documentary timbre + slower 1.6Hz nostalgic bed differentiated audio tone cleanly.",
+        "Physical crimson darkroom -> bright white lightbox prototype + real-time 0..23 sec cassette timer + 35mm SlideMountCaptions stood completely apart."
+      ],
+      "critique": [
+        "Beat 4 2012 film frame could overlay subtle real film-grain sprocket shadows on the borders."
+      ]
+    },
+    {
+      "id": "reel-012-flash-crash",
+      "date": "2026-12-13",
+      "title": "2010 Flash Crash: How One Bedroom Trader Wiped $1 Trillion",
+      "visualWorld": "ft-salmon-financial-wire-and-suburban-split",
+      "openingHook": "hounslow_bedroom_rig_to_crimson_trading_floor",
+      "colorPalette": ["#FFF1E5", "#111111", "#DC2626", "#059669"],
+      "cameraGrammar": ["bedroom_dolly", "ft_salmon_spoof_flicker", "dow_plunge_line_plot", "suburban_brick_contrast"],
+      "transitionsUsed": ["whip_pan_right", "paper_cut", "whip_pan_left"],
+      "durationSec": 34.71,
+      "aslSeconds": 2.0,
+      "whatWorked": [
+        "British narrator + fast 3.0Hz high-tempo pulse + live 3Hz flashing CANCELED (0.04s) orderbook rows on daylight FT Salmon newsprint (#FFF1E5) hit peak readability.",
+        "Suburban semi-detached Hounslow contrast vs red Wall Street chaos nailed Johnny-Harris-grade irony."
+      ],
+      "critique": [
+        "Batch render at concurrency=3 eliminated Chromium pipe write-EOF crashes completely."
+      ],
+      "nextExperiment": "When browser sign-in is live, batch-test A/B first-3-second hooks across Shorts & Reels Insights and pivot next wave toward 40-second high-RPM debt/banking collapses."
+    },
+    {
+      "id": "reel-013-knight-capital-mv",
+      "date": "2026-12-13",
+      "title": "One Untested Checkbox Blew $440M in 45 Minutes",
+      "visualWorld": "2012-colocation-server-cage-and-deployment-diff",
+      "openingHook": "live_per_second_capital_loss_to_1.1s_blade8_desync_interrupt",
+      "colorPalette": ["#070B10", "#EF4444", "#22C55E", "#F3F5F8", "#FACC15"],
+      "cameraGrammar": ["crash_zoom_counter", "whip_up_macro_rack", "cold_steel_polarity_flip", "stepped_order_cascade", "svg_burn_sparkline"],
+      "transitionsUsed": ["crash_zoom", "whip_pan_up", "whip_pan_left", "whip_pan_right", "cold_syntactic_loop"],
+      "durationSec": 28.71,
+      "aslSeconds": 1.6,
+      "whatWorked": [
+        "Zero 'In [year]...' opening: frame 0.0s launches directly into active -$163,000/sec counter followed by 1.1s Blade #8 red LED pattern interrupt.",
+        "48 kHz sidechain-ducked audio mix (-13.6 LUFS, 2 kHz music carve) plus ServerAlertCaptions at bottom: 505px (strictly inside x: 68..895, y: 280..1435 safe box).",
+        "Cold syntactic loop end ('One missed deployment check is the exact reason why' -> 'Your firm is bleeding...') with 0.14s tail and zero moral summary card."
+      ],
+      "critique": [
+        "Shot 1A left padding (left: 72) sits tight near left frame edge during enterFromScale=1.25; use left >= 96 on zoomed opener cards.",
+        "Keep FilmGrainAndVignette at low bitrate-friendly opacity + export libx264 -crf 24 -maxrate 14M to hold upload file sizes under 55 MB."
+      ],
+      "nextExperiment": "Audit live YouTube Studio Shown-in-Feed & VVSA curves across all 12 distinct worlds once uploaded via yt_api_schedule_all.py, then iterate on the top-2 retaining hook archetypes."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "totalDurationSec": 40.50,
+  "boomFrames": [2, 252, 666, 878, 996],
+  "stampFrames": [62, 451, 668, 940],
+  "whooshFrames": [163, 395, 608, 796, 992],
+  "clickFrames": [175, 252, 544, 618, 884, 1048]
+}

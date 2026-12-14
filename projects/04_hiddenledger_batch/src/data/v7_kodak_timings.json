@@ -1,0 +1,202 @@
+{
+  "totalDurationSec": 32.376,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 14.997
+    },
+    {
+      "id": "prototype",
+      "start": 14.997,
+      "end": 19.218
+    },
+    {
+      "id": "buried",
+      "start": 19.218,
+      "end": 20.999
+    },
+    {
+      "id": "fall",
+      "start": 20.999,
+      "end": 27.19
+    },
+    {
+      "id": "twist",
+      "start": 27.19,
+      "end": 32.376
+    }
+  ],
+  "pills": [
+    {
+      "text": "In 1975",
+      "start": 0.1,
+      "end": 1.468
+    },
+    {
+      "text": "an engineer handed",
+      "start": 1.739,
+      "end": 2.553
+    },
+    {
+      "text": "Kodak the very",
+      "start": 2.565,
+      "end": 3.425
+    },
+    {
+      "text": "first digital camera",
+      "start": 3.437,
+      "end": 4.64
+    },
+    {
+      "text": "and executives begged",
+      "start": 4.923,
+      "end": 5.925
+    },
+    {
+      "text": "him to keep",
+      "start": 5.937,
+      "end": 6.315
+    },
+    {
+      "text": "it a secret",
+      "start": 6.326,
+      "end": 6.892
+    },
+    {
+      "text": "Steven Sasson built",
+      "start": 7.232,
+      "end": 8.281
+    },
+    {
+      "text": "an eight-pound machine",
+      "start": 8.293,
+      "end": 9.154
+    },
+    {
+      "text": "from toaster parts",
+      "start": 9.166,
+      "end": 10.121
+    },
+    {
+      "text": "and a cassette",
+      "start": 10.133,
+      "end": 10.793
+    },
+    {
+      "text": "tape that took",
+      "start": 10.805,
+      "end": 11.359
+    },
+    {
+      "text": "twenty-three seconds to",
+      "start": 11.371,
+      "end": 12.408
+    },
+    {
+      "text": "snap a zero-point-zero-one-megapixel",
+      "start": 12.42,
+      "end": 14.425
+    },
+    {
+      "text": "photo",
+      "start": 14.437,
+      "end": 14.826
+    },
+    {
+      "text": "Terrified of killing",
+      "start": 15.168,
+      "end": 16.229
+    },
+    {
+      "text": "their profitable film",
+      "start": 16.241,
+      "end": 17.243
+    },
+    {
+      "text": "rolls",
+      "start": 17.255,
+      "end": 17.644
+    },
+    {
+      "text": "bosses said it",
+      "start": 17.927,
+      "end": 18.552
+    },
+    {
+      "text": "was cute",
+      "start": 18.564,
+      "end": 19.036
+    },
+    {
+      "text": "then told him",
+      "start": 19.401,
+      "end": 19.897
+    },
+    {
+      "text": "not to tell",
+      "start": 19.909,
+      "end": 20.404
+    },
+    {
+      "text": "anyone",
+      "start": 20.416,
+      "end": 20.828
+    },
+    {
+      "text": "Thirty-seven years later",
+      "start": 21.17,
+      "end": 22.432
+    },
+    {
+      "text": "Kodak filed for",
+      "start": 22.621,
+      "end": 23.541
+    },
+    {
+      "text": "bankruptcy the exact",
+      "start": 23.552,
+      "end": 24.779
+    },
+    {
+      "text": "same year Instagram",
+      "start": 24.791,
+      "end": 25.687
+    },
+    {
+      "text": "sold for a",
+      "start": 25.699,
+      "end": 26.253
+    },
+    {
+      "text": "billion dollars",
+      "start": 26.265,
+      "end": 27.019
+    },
+    {
+      "text": "Kodak didn't miss",
+      "start": 27.361,
+      "end": 28.293
+    },
+    {
+      "text": "the future",
+      "start": 28.305,
+      "end": 28.835
+    },
+    {
+      "text": "They invented it",
+      "start": 29.177,
+      "end": 29.85
+    },
+    {
+      "text": "then locked it",
+      "start": 30.168,
+      "end": 30.675
+    },
+    {
+      "text": "in a safe",
+      "start": 30.687,
+      "end": 31.276
+    }
+  ]
+}

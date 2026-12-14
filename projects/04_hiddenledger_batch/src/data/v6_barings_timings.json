@@ -1,0 +1,177 @@
+{
+  "totalDurationSec": 33.884,
+  "beats": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 7.721
+    },
+    {
+      "id": "setup",
+      "start": 7.721,
+      "end": 14.67
+    },
+    {
+      "id": "crash",
+      "start": 14.67,
+      "end": 22.089
+    },
+    {
+      "id": "collapse",
+      "start": 22.089,
+      "end": 29.413
+    },
+    {
+      "id": "twist",
+      "start": 29.413,
+      "end": 33.884
+    }
+  ],
+  "pills": [
+    {
+      "text": "In 1995 one twenty-eight-year-old",
+      "start": 0.1,
+      "end": 2.623
+    },
+    {
+      "text": "trader bankrupted Britain's",
+      "start": 2.635,
+      "end": 3.885
+    },
+    {
+      "text": "oldest merchant bank",
+      "start": 3.897,
+      "end": 4.901
+    },
+    {
+      "text": "using a secret",
+      "start": 4.913,
+      "end": 5.591
+    },
+    {
+      "text": "account numbered eighty-eight-eight-eight-eight",
+      "start": 5.602,
+      "end": 7.32
+    },
+    {
+      "text": "Nick Leeson ran",
+      "start": 8.122,
+      "end": 9.01
+    },
+    {
+      "text": "Barings Futures in",
+      "start": 9.022,
+      "end": 9.898
+    },
+    {
+      "text": "Singapore controlling both",
+      "start": 9.91,
+      "end": 11.464
+    },
+    {
+      "text": "the trading floor",
+      "start": 11.475,
+      "end": 12.305
+    },
+    {
+      "text": "and the back",
+      "start": 12.316,
+      "end": 12.749
+    },
+    {
+      "text": "office with zero",
+      "start": 12.76,
+      "end": 13.601
+    },
+    {
+      "text": "oversight",
+      "start": 13.613,
+      "end": 14.267
+    },
+    {
+      "text": "When the Kobe",
+      "start": 15.073,
+      "end": 15.739
+    },
+    {
+      "text": "earthquake hammered Tokyo",
+      "start": 15.751,
+      "end": 16.942
+    },
+    {
+      "text": "stocks Leeson hid",
+      "start": 16.954,
+      "end": 18.052
+    },
+    {
+      "text": "over one point",
+      "start": 18.064,
+      "end": 18.788
+    },
+    {
+      "text": "three billion dollars",
+      "start": 18.8,
+      "end": 19.781
+    },
+    {
+      "text": "in losses inside",
+      "start": 19.793,
+      "end": 20.716
+    },
+    {
+      "text": "that hidden error",
+      "start": 20.728,
+      "end": 21.288
+    },
+    {
+      "text": "ledger",
+      "start": 21.3,
+      "end": 21.686
+    },
+    {
+      "text": "By February twenty-sixth",
+      "start": 22.492,
+      "end": 23.788
+    },
+    {
+      "text": "the two-hundred-thirty-three-year-old bank",
+      "start": 23.893,
+      "end": 25.587
+    },
+    {
+      "text": "collapsed overnight and",
+      "start": 25.599,
+      "end": 26.615
+    },
+    {
+      "text": "was sold to",
+      "start": 26.627,
+      "end": 27.094
+    },
+    {
+      "text": "ING for a",
+      "start": 27.106,
+      "end": 27.842
+    },
+    {
+      "text": "single British pound",
+      "start": 27.854,
+      "end": 29.01
+    },
+    {
+      "text": "A royal fortune",
+      "start": 29.816,
+      "end": 30.751
+    },
+    {
+      "text": "erased by one",
+      "start": 30.763,
+      "end": 31.604
+    },
+    {
+      "text": "trader nobody checked",
+      "start": 31.615,
+      "end": 32.784
+    }
+  ]
+}
