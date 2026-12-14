@@ -43,6 +43,7 @@ Scheduled across **3 slots/day (`4h / 6h / 14h` spacing)** anchored to `@Magnate
 
 | Path | Contents |
 |---|---|
+| [`GOALS_ROADMAP_AND_LINKS.md`](GOALS_ROADMAP_AND_LINKS.md) | **Master Mission Doc:** Original research URLs from Turn 1 (`@earn.edits`, `@MagnatesMedia`, `@JohnnyHarris`, `@HowMoneyWorks`, upload repos), non-negotiable viral craft rules, remaining launch items, and **Wave 3 Backlog (`Ep 13–24` story prompts & visual worlds)**. |
 | `research/` | Complete chronological research trail (`01_earn_edits_deep_research.md` through `06_hiddenledger_million_view_master_report.md`), raw `yt-dlp` competitor logs (`channel_audit/`), verbatim viral transcripts (`viral_refs/`), and all 14 visual strip/DP/banner crop checks (`audit_frames/`). |
 | `videos/` | All 12 audio-mastered `1080×1920` H.264/AAC MP4s from day 1 (`01_v9_knight_capital.mp4` through `12_v8_flashcrash.mp4`). |
 | `brand_kit/` | Clean non-AI vector DPs (`AmberPop` & `Obsidian`), `2560×1440` Banner, legacy v1 comparisons (`v1_legacy/`), `HIDDENLEDGER_CHANNEL_AND_SCHEDULE.md`, `upload_schedule.csv`, `shorts_autopost_queue.json`, `youtubeuploader_meta/` (`12` JSONs), and `yt_scheduled_videos_log.json`. |
