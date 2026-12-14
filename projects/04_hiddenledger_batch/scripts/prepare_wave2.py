@@ -1,12 +1,11 @@
+import argparse
 import asyncio
 import json
 import math
 import os
-import random
 import struct
-import subprocess
 import wave
-import edge_tts
+from audio_master_utils import FPS, SR, generate_edge_tts_trimmed, master_audio_two_pass
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIO_DIR = os.path.join(BASE_DIR, "public", "audio")
@@ -45,22 +44,23 @@ SCRIPTS = {
     },
     "v8_flashcrash": {
         "voice": "en-GB-RyanNeural",
-        "rate": "+8%",
+        "rate": "+9%",
+        "tail_pad_sec": 0.14,
         "chords": [(61.74, 92.5, 138.59), (55.0, 82.41, 123.47), (49.0, 73.42, 110.0), (58.27, 87.31, 130.81)],
-        "pulse_hz": 3.0,
-        "vol_bed": 0.26,
+        "pulse_hz": 3.2,
+        "vol_bed": 0.28,
         "beats": [
-            {"id": "hook", "text": "In 2010, a lone trader in sweatpants wiped one trillion dollars off Wall Street in thirty-six minutes from his parents' bedroom."},
-            {"id": "method", "text": "Working from suburban West London, Navinder Singh Sarao modified software to flood Chicago futures with fake sell orders he instantly canceled."},
-            {"id": "crash", "text": "On May sixth, high-frequency algorithms panicked and triggered the infamous Flash Crash, plunging the Dow nearly one thousand points."},
-            {"id": "arrest", "text": "Sarao pocketed forty million dollars and kept driving a battered hatchback until US marshals knocked on his door five years later."},
-            {"id": "twist", "text": "Global markets shattered by one computer in Hounslow."},
+            {"id": "hook", "text": "Every Wall Street algorithm is dumping stocks in sheer panic, and a guy in sweatpants caused it."},
+            {"id": "method", "text": "From his West London bedroom, Navinder Singh Sarao modified code to flood Chicago futures with fake sell walls he instantly canceled."},
+            {"id": "crash", "text": "High-frequency bots panicked and plunged the Dow nearly one thousand points, erasing one trillion dollars in thirty-six minutes."},
+            {"id": "arrest", "text": "Sarao pocketed forty million dollars and drove a beat-up hatchback until marshals arrived five years later."},
+            {"id": "twist", "text": "One bedroom computer in Hounslow is the exact reason why"},
         ],
     },
 }
 
 
-def write_wav(path, samples, sr=44100):
+def write_wav(path, samples, sr=SR):
     with wave.open(path, "w") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
@@ -69,17 +69,17 @@ def write_wav(path, samples, sr=44100):
 
 
 def gen_bed(vid: str, cfg: dict, dur: float):
-    sr = 44100
+    sr = SR
     chords = cfg["chords"]
     hz = cfg["pulse_hz"]
     bed = []
-    for i in range(int(sr * (dur + 1.0))):
+    for i in range(int(sr * (dur + 0.4))):
         t = i / sr
         f1, f2, f3 = chords[int(t / 3.5) % len(chords)]
         pulse = 0.52 + 0.48 * (0.5 + 0.5 * math.sin(2 * math.pi * hz * t - math.pi / 2)) ** 2
         pad = math.sin(2 * math.pi * f1 * t) * 0.42 + math.sin(2 * math.pi * f2 * t) * 0.28 + math.sin(2 * math.pi * f3 * t) * 0.16
-        fade = min(1.0, t / 0.8) * min(1.0, max(0.0, (dur - t) / 1.0))
-        bed.append(pad * pulse * fade * 0.28)
+        attack = min(1.0, t / 0.06)
+        bed.append(pad * pulse * attack * 0.28)
     bed_path = os.path.join(AUDIO_DIR, f"{vid}_bed.wav")
     write_wav(bed_path, bed, sr)
     return bed_path
@@ -89,16 +89,7 @@ async def gen_vo(vid: str, cfg: dict):
     beats = cfg["beats"]
     full_text = " ".join(b["text"] for b in beats)
     out_mp3 = os.path.join(AUDIO_DIR, f"{vid}_vo.mp3")
-    comm = edge_tts.Communicate(full_text, cfg["voice"], rate=cfg["rate"], boundary="WordBoundary")
-    words = []
-    with open(out_mp3, "wb") as f:
-        async for ch in comm.stream():
-            if ch["type"] == "audio":
-                f.write(ch["data"])
-            elif ch["type"] == "WordBoundary":
-                s = ch["offset"] / 10_000_000.0
-                d = ch["duration"] / 10_000_000.0
-                words.append({"word": ch["text"], "start": round(s, 3), "end": round(s + d, 3)})
+    words = await generate_edge_tts_trimmed(full_text, cfg["voice"], cfg["rate"], out_mp3)
 
     pills, buf = [], []
     for i, w in enumerate(words):
@@ -117,20 +108,31 @@ async def gen_vo(vid: str, cfg: dict):
             pauses.append((gap, words[i]["end"], words[i + 1]["start"]))
     top4 = sorted(sorted(pauses, key=lambda x: x[0], reverse=True)[:4], key=lambda x: x[1])
 
+    tail_pad = float(cfg.get("tail_pad_sec", 0.14))
     beat_timings = []
     prev = 0.0
     for idx, b in enumerate(beats):
         if idx < len(top4):
             end_t = round((top4[idx][1] + top4[idx][2]) / 2.0, 3)
         else:
-            end_t = round(words[-1]["end"] + 1.1, 3)
+            end_t = round(words[-1]["end"] + tail_pad, 3)
         beat_timings.append({"id": b["id"], "start": prev, "end": end_t})
         prev = end_t
 
     total_sec = beat_timings[-1]["end"]
     out_json = os.path.join(SRC_DATA_DIR, f"{vid}_timings.json")
     with open(out_json, "w", encoding="utf-8") as jf:
-        json.dump({"totalDurationSec": total_sec, "beats": beat_timings, "pills": pills}, jf, indent=2, ensure_ascii=False)
+        json.dump(
+            {
+                "totalDurationSec": total_sec,
+                "durationInFrames": round(total_sec * FPS),
+                "beats": beat_timings,
+                "pills": pills,
+            },
+            jf,
+            indent=2,
+            ensure_ascii=False,
+        )
     print(f"{vid}: {total_sec:.2f}s ({round(total_sec*30)}f), {len(pills)} pills, beats={[round(b['end'],2) for b in beat_timings]}")
     return total_sec, beat_timings
 
@@ -138,34 +140,38 @@ async def gen_vo(vid: str, cfg: dict):
 def mix_audio(vid: str, cfg: dict, bed_path: str, total_sec: float, beats: list):
     inputs = ["-i", bed_path, "-i", os.path.join(AUDIO_DIR, f"{vid}_vo.mp3")]
     parts = [
-        f"[0:a]aresample=44100,aformat=channel_layouts=stereo,volume={cfg['vol_bed']}[bed]",
-        f"[1:a]aresample=44100,aformat=channel_layouts=stereo,apad=whole_dur={total_sec:.3f},volume=1.22[vo]",
+        f"[0:a]aresample={SR},aformat=channel_layouts=stereo,equalizer=f=2000:width_type=o:width=1.4:g=-3.5,volume={cfg['vol_bed']}[bed_raw]",
+        f"[1:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=85,equalizer=f=2400:width_type=o:width=1.2:g=2.2,apad=whole_dur={total_sec:.3f},volume=1.22,asplit=2[vo_mix][vo_sc]",
+        "[bed_raw][vo_sc]sidechaincompress=threshold=0.018:ratio=4.8:attack=12:release=160:makeup=1[bed_duck]",
     ]
-    labels = ["[bed]", "[vo]"]
-    cues = []
-    for i, b in enumerate(beats):
+    labels = ["[bed_duck]", "[vo_mix]"]
+    cues = [("sfx_boom.wav", 0, 0.50), ("sfx_click.wav", 32, 0.42)]
+    for i, b in enumerate(beats[1:], start=1):
         sf = int(b["start"] * FPS)
-        if i == 0 or i in (2, 4):
-            cues.append(("sfx_boom.wav", sf + 1, 0.44))
-        if i > 0:
-            cues.append(("sfx_whoosh.wav", max(0, sf - 4), 0.34))
-        cues.append(("sfx_click.wav", sf + 42, 0.34))
+        cues.append(("sfx_whoosh.wav", max(0, sf - 4), 0.35))
+        if i in (1, 2, 3):
+            cues.append(("sfx_boom.wav", sf + 1, 0.45))
+        cues.append(("sfx_click.wav", sf + 36, 0.36))
 
     for idx, (fn, frame_num, vol) in enumerate(cues, start=2):
         inputs.extend(["-i", os.path.join(AUDIO_DIR, fn)])
         ms = int((frame_num / FPS) * 1000)
         lbl = f"[s{idx}]"
-        parts.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,volume={vol},adelay={ms}|{ms}{lbl}")
+        parts.append(f"[{idx}:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=65,volume={vol},adelay={ms}|{ms}{lbl}")
         labels.append(lbl)
 
-    parts.append(f"{''.join(labels)}amix=inputs={len(labels)}:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.95,loudnorm=I=-13.0:LRA=4.0:TP=-1.0[out]")
     out_wav = os.path.join(OUT_DIR, f"{vid}_mix.wav")
-    subprocess.run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(parts), "-map", "[out]", "-t", f"{total_sec:.3f}", out_wav], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    print(f"Mixed {out_wav}")
+    master_audio_two_pass(inputs, parts, labels, total_sec, out_wav, sr=SR, target_i=-14.0, target_tp=-1.5, target_lra=5.5)
 
 
 async def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", default="", help="Comma-separated video ids to process (default: all)")
+    args = ap.parse_args()
+    targets = {x.strip() for x in args.only.split(",") if x.strip()}
     for vid, cfg in SCRIPTS.items():
+        if targets and vid not in targets:
+            continue
         total_sec, beats = await gen_vo(vid, cfg)
         bed_path = gen_bed(vid, cfg, total_sec)
         mix_audio(vid, cfg, bed_path, total_sec, beats)

@@ -1,172 +1,178 @@
 {
-  "totalDurationSec": 30.324,
+  "totalDurationSec": 27.911,
+  "durationInFrames": 837,
   "beats": [
     {
       "id": "hook",
       "start": 0.0,
-      "end": 6.83
+      "end": 4.441
     },
     {
       "id": "flight",
-      "start": 6.83,
-      "end": 12.097
+      "start": 4.441,
+      "end": 10.976
     },
     {
       "id": "radar",
-      "start": 12.097,
-      "end": 18.253
+      "start": 10.976,
+      "end": 17.18
     },
     {
       "id": "landing",
-      "start": 18.253,
-      "end": 24.101
+      "start": 17.18,
+      "end": 23.029
     },
     {
       "id": "twist",
-      "start": 24.101,
-      "end": 30.324
+      "start": 23.029,
+      "end": 27.911
     }
   ],
   "pills": [
     {
-      "text": "In 1987 a nineteen-year-old",
-      "start": 0.097,
-      "end": 2.176
+      "text": "Soviet fighter jets",
+      "start": 0.0,
+      "end": 0.986
     },
     {
-      "text": "flew a tiny",
-      "start": 2.2,
-      "end": 2.795
+      "text": "had a rogue",
+      "start": 1.009,
+      "end": 1.491
     },
     {
-      "text": "rental plane straight",
-      "start": 2.807,
-      "end": 3.707
+      "text": "plane in their",
+      "start": 1.502,
+      "end": 1.972
     },
     {
-      "text": "through Soviet air",
-      "start": 3.73,
-      "end": 4.548
+      "text": "crosshairs and were",
+      "start": 1.995,
+      "end": 3.039
     },
     {
-      "text": "defenses and landed",
-      "start": 4.559,
-      "end": 5.541
+      "text": "ordered not to",
+      "start": 3.05,
+      "end": 3.601
     },
     {
-      "text": "next to the",
-      "start": 5.564,
-      "end": 5.961
+      "text": "fire",
+      "start": 3.624,
+      "end": 4.036
     },
     {
-      "text": "Kremlin",
-      "start": 5.973,
-      "end": 6.417
+      "text": "Nineteen-year-old Mathias Rust",
+      "start": 4.847,
+      "end": 6.303
     },
     {
-      "text": "Mathias Rust took",
-      "start": 7.243,
-      "end": 8.166
+      "text": "took off from",
+      "start": 6.326,
+      "end": 6.831
     },
     {
-      "text": "off from Finland",
-      "start": 8.189,
-      "end": 8.949
+      "text": "Finland with forty",
+      "start": 6.853,
+      "end": 7.656
     },
     {
-      "text": "turned east and",
-      "start": 9.1,
-      "end": 9.907
+      "text": "hours of flight",
+      "start": 7.679,
+      "end": 8.275
     },
     {
-      "text": "crossed the world's",
-      "start": 9.93,
-      "end": 10.678
+      "text": "time crossing the",
+      "start": 8.298,
+      "end": 9.262
     },
     {
-      "text": "most guarded border",
-      "start": 10.701,
-      "end": 11.682
+      "text": "world's most guarded",
+      "start": 9.285,
+      "end": 10.156
     },
     {
-      "text": "Soviet radar tracked",
-      "start": 12.512,
-      "end": 13.621
+      "text": "border",
+      "start": 10.179,
+      "end": 10.569
     },
     {
-      "text": "him and fighter",
-      "start": 13.633,
-      "end": 14.171
+      "text": "Air defense radar",
+      "start": 11.383,
+      "end": 12.312
     },
     {
-      "text": "jets scrambled but",
-      "start": 14.182,
-      "end": 15.257
+      "text": "tracked him at",
+      "start": 12.335,
+      "end": 12.817
     },
     {
-      "text": "confused commanders mistook",
-      "start": 15.28,
-      "end": 16.612
+      "text": "zero altitude yet",
+      "start": 12.84,
+      "end": 13.975
     },
     {
-      "text": "him for a",
-      "start": 16.636,
-      "end": 16.998
+      "text": "commanders mistook his",
+      "start": 13.998,
+      "end": 15.042
     },
     {
-      "text": "friendly trainer",
-      "start": 17.021,
-      "end": 17.839
+      "text": "rental Cessna for",
+      "start": 15.064,
+      "end": 15.913
+    },
+    {
+      "text": "a friendly trainer",
+      "start": 15.925,
+      "end": 16.773
     },
     {
       "text": "He touched down",
-      "start": 18.668,
-      "end": 19.276
+      "start": 17.587,
+      "end": 18.195
     },
     {
-      "text": "on a bridge",
-      "start": 19.299,
-      "end": 19.743
+      "text": "beside Saint Basil's",
+      "start": 18.207,
+      "end": 19.204
     },
     {
-      "text": "beside Red Square casually",
-      "start": 19.755,
-      "end": 21.378
+      "text": "Cathedral in Red Square",
+      "start": 19.227,
+      "end": 20.374
     },
     {
-      "text": "signing autographs before",
-      "start": 21.402,
-      "end": 22.593
+      "text": "and signed autographs",
+      "start": 20.386,
+      "end": 21.257
     },
     {
-      "text": "the KGB arrived",
-      "start": 22.605,
-      "end": 23.692
+      "text": "before the KGB",
+      "start": 21.28,
+      "end": 22.14
     },
     {
-      "text": "One teenager humiliated",
-      "start": 24.509,
-      "end": 25.946
+      "text": "arrived",
+      "start": 22.163,
+      "end": 22.633
     },
     {
-      "text": "a superpower and",
-      "start": 25.97,
-      "end": 26.776
+      "text": "One kid humiliated",
+      "start": 23.425,
+      "end": 24.548
     },
     {
-      "text": "triggered the purge",
-      "start": 26.799,
-      "end": 27.535
+      "text": "a superpower purged",
+      "start": 24.571,
+      "end": 25.787
     },
     {
-      "text": "of hundreds of",
-      "start": 27.547,
-      "end": 28.166
+      "text": "hundreds of generals",
+      "start": 25.81,
+      "end": 26.773
     },
     {
-      "text": "Soviet generals",
-      "start": 28.189,
-      "end": 29.124
+      "text": "and proved why",
+      "start": 26.922,
+      "end": 27.771
     }
   ]
 }

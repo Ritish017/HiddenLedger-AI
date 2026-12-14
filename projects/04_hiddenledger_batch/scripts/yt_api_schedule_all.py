@@ -170,6 +170,9 @@ def build_video_body(row: dict, publish_at_iso: str, synthetic_flag: bool) -> di
             "selfDeclaredMadeForKids": False,
             "containsSyntheticMedia": synthetic_flag,
         },
+        "paidProductPlacementDetails": {
+            "hasPaidProductPlacement": False,
+        },
     }
 
 
@@ -177,7 +180,12 @@ def upload_video_resumable(youtube, video_path: pathlib.Path, body: dict) -> str
     from googleapiclient.http import MediaFileUpload
 
     media = MediaFileUpload(str(video_path), chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
-    req = youtube.videos().insert(part="snippet,status", body=body, media_body=media, notifySubscribers=False)
+    req = youtube.videos().insert(
+        part="snippet,status,paidProductPlacementDetails",
+        body=body,
+        media_body=media,
+        notifySubscribers=False,
+    )
     response = None
     while response is None:
         status, response = req.next_chunk()
@@ -198,6 +206,8 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="Max pending videos to upload this run (0 = all)")
     ap.add_argument("--synthetic", action="store_true", help="Set containsSyntheticMedia=true on uploads")
     ap.add_argument("--post-comments", action="store_true", help="Post top-level engagement question comment")
+    ap.add_argument("--update-metadata", action="store_true", help="Update title/description/tags/paidProductPlacement on already-uploaded videos")
+    ap.add_argument("--post-live-comments", action="store_true", help="Post pinned_comment_hook on already-public videos where comment_id is null")
     ap.add_argument("--dry-run", action="store_true", help="Validate CSV, video paths, timestamps, and JSON payloads without network calls")
     args = ap.parse_args()
 
@@ -235,6 +245,59 @@ def main():
         save_state(state_path, state)
 
     if args.banner_only:
+        return
+
+    rows_by_slot = {r["slot"]: r for r in rows}
+
+    if args.update_metadata and state.get("videos"):
+        print("\n=== Updating metadata & paidProductPlacementDetails on uploaded videos ===")
+        ids = [v["video_id"] for _, v in sorted(state["videos"].items(), key=lambda kv: int(kv[0]))]
+        cur_resp = youtube.videos().list(part="snippet,status,paidProductPlacementDetails", id=",".join(ids)).execute()
+        cur_by_id = {it["id"]: it for it in cur_resp.get("items", [])}
+        for slot, info in sorted(state["videos"].items(), key=lambda kv: int(kv[0])):
+            row = rows_by_slot.get(slot)
+            vid = info["video_id"]
+            existing = cur_by_id.get(vid)
+            if not row or not existing:
+                continue
+            new_meta = build_video_body(row, info.get("publish_at", ""), args.synthetic)
+            upd_body = {
+                "id": vid,
+                "snippet": new_meta["snippet"],
+                "paidProductPlacementDetails": new_meta["paidProductPlacementDetails"],
+            }
+            youtube.videos().update(part="snippet,paidProductPlacementDetails", body=upd_body).execute()
+            info["title"] = new_meta["snippet"]["title"]
+            print(f"  Updated Slot {int(slot):02d} ({vid}): {info['title']}")
+        save_state(state_path, state)
+
+    if args.post_live_comments and state.get("videos"):
+        print("\n=== Checking public videos for missing opening engagement comments ===")
+        ids = [v["video_id"] for _, v in sorted(state["videos"].items(), key=lambda kv: int(kv[0]))]
+        st_resp = youtube.videos().list(part="status", id=",".join(ids)).execute()
+        pub_map = {it["id"]: it.get("status", {}).get("privacyStatus") for it in st_resp.get("items", [])}
+        for slot, info in sorted(state["videos"].items(), key=lambda kv: int(kv[0])):
+            vid = info["video_id"]
+            if info.get("comment_id") or pub_map.get(vid) != "public":
+                continue
+            row = rows_by_slot.get(slot)
+            hook_txt = row.get("pinned_comment_hook", "").strip() if row else ""
+            if not hook_txt:
+                continue
+            c_resp = youtube.commentThreads().insert(
+                part="snippet",
+                body={
+                    "snippet": {
+                        "videoId": vid,
+                        "topLevelComment": {"snippet": {"textOriginal": hook_txt}},
+                    }
+                },
+            ).execute()
+            info["comment_id"] = c_resp["id"]
+            print(f"  Posted comment on live Slot {int(slot):02d} ({vid}): {c_resp['id']} -> pin in Studio!")
+        save_state(state_path, state)
+
+    if args.update_metadata or args.post_live_comments:
         return
 
     uploaded_count = 0

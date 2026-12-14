@@ -1,3 +1,4 @@
+import argparse
 import asyncio
 import json
 import math
@@ -9,8 +10,8 @@ import time
 import urllib.parse
 import urllib.request
 import wave
-import edge_tts
 from PIL import Image, ImageEnhance, ImageOps
+from audio_master_utils import FPS, SR, generate_edge_tts_trimmed, master_audio_two_pass
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIO_DIR = os.path.join(BASE_DIR, "public", "audio")
@@ -36,24 +37,28 @@ SCRIPTS = {
     },
     "v2_redsquare": {
         "voice": "en-US-GuyNeural",
-        "rate": "+7%",
+        "rate": "+9%",
+        "tail_pad_sec": 0.14,
+        "loop_mode": True,
         "beats": [
-            {"id": "hook", "text": "In 1987, a nineteen-year-old flew a tiny rental plane straight through Soviet air defenses and landed next to the Kremlin."},
-            {"id": "flight", "text": "Mathias Rust took off from Finland, turned east, and crossed the world's most guarded border."},
-            {"id": "radar", "text": "Soviet radar tracked him and fighter jets scrambled, but confused commanders mistook him for a friendly trainer."},
-            {"id": "landing", "text": "He touched down on a bridge beside Red Square, casually signing autographs before the KGB arrived."},
-            {"id": "twist", "text": "One teenager humiliated a superpower and triggered the purge of hundreds of Soviet generals."},
+            {"id": "hook", "text": "Soviet fighter jets had a rogue plane in their crosshairs, and were ordered not to fire."},
+            {"id": "flight", "text": "Nineteen-year-old Mathias Rust took off from Finland with forty hours of flight time, crossing the world's most guarded border."},
+            {"id": "radar", "text": "Air defense radar tracked him at zero altitude, yet commanders mistook his rental Cessna for a friendly trainer."},
+            {"id": "landing", "text": "He touched down beside Saint Basil's Cathedral in Red Square and signed autographs before the KGB arrived."},
+            {"id": "twist", "text": "One kid humiliated a superpower, purged hundreds of generals, and proved why"},
         ],
     },
     "v3_blockbuster": {
         "voice": "en-US-GuyNeural",
-        "rate": "+7%",
+        "rate": "+9%",
+        "tail_pad_sec": 0.14,
+        "loop_mode": True,
         "beats": [
-            {"id": "hook", "text": "In the year 2000, Blockbuster had the chance to buy Netflix for fifty million dollars and laughed them out of the room."},
-            {"id": "meeting", "text": "Netflix was bleeding cash, while Blockbuster ruled nine thousand stores and eight hundred million in late fees."},
-            {"id": "contrast", "text": "Blockbuster bet on physical shelves. Netflix mailed red envelopes and bet everything on streaming."},
-            {"id": "collapse", "text": "Ten years later, Blockbuster filed for bankruptcy. Today, Netflix is worth hundreds of billions."},
-            {"id": "twist", "text": "Never laugh at a startup trying to kill your late fees."},
+            {"id": "hook", "text": "They laughed a struggling startup out of the boardroom over fifty million dollars, and sealed their own bankruptcy."},
+            {"id": "meeting", "text": "While the tiny startup bled cash mailing red envelopes, Blockbuster ruled nine thousand stores and eight hundred million in late fees."},
+            {"id": "contrast", "text": "Blockbuster protected physical shelves. Netflix ditched late fees forever and bet everything on instant streaming."},
+            {"id": "collapse", "text": "Ten years later, Blockbuster went bankrupt. Today, Netflix is worth hundreds of billions."},
+            {"id": "twist", "text": "Protecting short-term late fees is the exact reason why"},
         ],
     },
     "v4_swift": {
@@ -85,16 +90,7 @@ async def gen_vo(vid: str, cfg: dict):
     beats = cfg["beats"]
     full_text = " ".join(b["text"] for b in beats)
     out_mp3 = os.path.join(AUDIO_DIR, f"{vid}_vo.mp3")
-    comm = edge_tts.Communicate(full_text, cfg["voice"], rate=cfg["rate"], boundary="WordBoundary")
-    words = []
-    with open(out_mp3, "wb") as f:
-        async for ch in comm.stream():
-            if ch["type"] == "audio":
-                f.write(ch["data"])
-            elif ch["type"] == "WordBoundary":
-                s = ch["offset"] / 10_000_000.0
-                d = ch["duration"] / 10_000_000.0
-                words.append({"word": ch["text"], "start": round(s, 3), "end": round(s + d, 3)})
+    words = await generate_edge_tts_trimmed(full_text, cfg["voice"], cfg["rate"], out_mp3)
 
     # Build tight 2-4 word pills
     pills, buf = [], []
@@ -107,33 +103,48 @@ async def gen_vo(vid: str, cfg: dict):
     if buf:
         pills.append({"text": " ".join(x["word"] for x in buf), "start": buf[0]["start"], "end": buf[-1]["end"]})
 
-    # Find exact 4 longest inter-sentence pauses (5 beats -> 4 splits)
-    pauses = []
-    for i in range(len(words) - 1):
-        gap = words[i + 1]["start"] - words[i]["end"]
-        if gap > 0.35:
-            pauses.append((gap, words[i]["end"], words[i + 1]["start"]))
-    top4 = sorted(sorted(pauses, key=lambda x: x[0], reverse=True)[:4], key=lambda x: x[1])
-
+    # Match each beat split deterministically via cumulative spoken word count (robust when edge-tts pauses vary)
+    import re as _re
+    tail_pad = float(cfg.get("tail_pad_sec", 0.14))
     beat_timings = []
     prev = 0.0
+    cum_chars = 0
+    word_cum = []
+    for w in words:
+        cum_chars += len(_re.sub(r"[^a-z0-9]", "", w["word"].lower()))
+        word_cum.append(cum_chars)
+
+    target_chars = 0
     for idx, b in enumerate(beats):
-        if idx < len(top4):
-            end_t = round((top4[idx][1] + top4[idx][2]) / 2.0, 3)
+        if idx < len(beats) - 1 and words:
+            target_chars += len(_re.sub(r"[^a-z0-9]", "", b["text"].lower()))
+            w_idx = min(range(len(word_cum)), key=lambda i: abs(word_cum[i] - target_chars))
+            nxt = words[w_idx + 1]["start"] if w_idx + 1 < len(words) else words[w_idx]["end"] + 0.05
+            end_t = round((words[w_idx]["end"] + nxt) / 2.0, 3)
         else:
-            end_t = round(words[-1]["end"] + 1.2, 3)
+            end_t = round(words[-1]["end"] + tail_pad, 3)
         beat_timings.append({"id": b["id"], "start": prev, "end": end_t})
         prev = end_t
 
     total_sec = beat_timings[-1]["end"]
     out_json = os.path.join(SRC_DATA_DIR, f"{vid}_timings.json")
     with open(out_json, "w", encoding="utf-8") as jf:
-        json.dump({"totalDurationSec": total_sec, "beats": beat_timings, "pills": pills}, jf, indent=2, ensure_ascii=False)
-    print(f"{vid}: {total_sec:.2f}s, {len(pills)} pills, beats={[round(b['end'],2) for b in beat_timings]}")
+        json.dump(
+            {
+                "totalDurationSec": total_sec,
+                "durationInFrames": round(total_sec * FPS),
+                "beats": beat_timings,
+                "pills": pills,
+            },
+            jf,
+            indent=2,
+            ensure_ascii=False,
+        )
+    print(f"{vid}: {total_sec:.2f}s ({round(total_sec * FPS)}f), {len(pills)} pills, beats={[round(b['end'],2) for b in beat_timings]}")
     return total_sec, beat_timings
 
 
-def write_wav(path, samples, sr=44100):
+def write_wav(path, samples, sr=SR):
     with wave.open(path, "w") as wf:
         wf.setnchannels(1)
         wf.setsampwidth(2)
@@ -142,8 +153,8 @@ def write_wav(path, samples, sr=44100):
 
 
 def gen_shared_sfx_and_beds(max_sec=44.0):
-    sr = 44100
-    # boom, whoosh, click, stamp
+    sr = SR
+    # boom, whoosh, click, stamp at 48 kHz
     boom, ph = [], 0.0
     for i in range(int(sr * 0.9)):
         t = i / sr
@@ -170,41 +181,42 @@ def gen_shared_sfx_and_beds(max_sec=44.0):
     for i in range(int(sr * max_sec)):
         t = i / sr
         f1, f2, f3 = chords[int(t / 4.0) % len(chords)]
-        pulse = 0.55 + 0.45 * (0.5 + 0.5 * math.sin(2 * math.pi * 2.0 * t - math.pi / 2)) ** 2
+        pulse = 0.55 + 0.45 * (0.5 + 0.5 * math.sin(2 * math.pi * 2.4 * t - math.pi / 2)) ** 2
         pad = math.sin(2 * math.pi * f1 * t) * 0.42 + math.sin(2 * math.pi * f2 * t) * 0.28 + math.sin(2 * math.pi * f3 * t) * 0.16
-        fade = min(1.0, t / 1.2) * min(1.0, max(0.0, (max_sec - t) / 1.5))
-        bed.append(pad * pulse * fade * 0.28)
+        attack = min(1.0, t / 0.06)
+        bed.append(pad * pulse * attack * 0.28)
     write_wav(os.path.join(AUDIO_DIR, "music_bed.wav"), bed, sr)
 
 
 def mix_audio(vid: str, total_sec: float, beats: list):
     inputs = ["-i", os.path.join(AUDIO_DIR, "music_bed.wav"), "-i", os.path.join(AUDIO_DIR, f"{vid}_vo.mp3")]
     parts = [
-        "[0:a]aresample=44100,aformat=channel_layouts=stereo,volume=0.25[bed]",
-        f"[1:a]aresample=44100,aformat=channel_layouts=stereo,apad=whole_dur={total_sec:.3f},volume=1.18[vo]",
+        f"[0:a]aresample={SR},aformat=channel_layouts=stereo,equalizer=f=2000:width_type=o:width=1.4:g=-3.5,volume=0.30[bed_raw]",
+        f"[1:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=85,equalizer=f=2400:width_type=o:width=1.2:g=2.2,apad=whole_dur={total_sec:.3f},volume=1.20,asplit=2[vo_mix][vo_sc]",
+        "[bed_raw][vo_sc]sidechaincompress=threshold=0.018:ratio=4.8:attack=12:release=160:makeup=1[bed_duck]",
     ]
-    labels = ["[bed]", "[vo]"]
-    cues = []
-    for i, b in enumerate(beats):
+    labels = ["[bed_duck]", "[vo_mix]"]
+    cues = [("sfx_boom.wav", 0, 0.50), ("sfx_click.wav", 33, 0.42)]
+    for i, b in enumerate(beats[1:], start=1):
         sf = int(b["start"] * FPS)
-        if i == 0 or i in (2, 4):
-            cues.append(("sfx_boom.wav", sf + 2, 0.48))
-        if i > 0:
-            cues.append(("sfx_whoosh.wav", max(0, sf - 4), 0.35))
-        cues.append(("sfx_click.wav", sf + 36, 0.38))
-        cues.append(("sfx_stamp.wav", sf + 54, 0.45))
+        cues.append(("sfx_whoosh.wav", max(0, sf - 4), 0.35))
+        if i in (1, 2, 3):
+            cues.append(("sfx_boom.wav", sf + 1, 0.45))
+        cues.append(("sfx_click.wav", sf + 36, 0.36))
+        cues.append(("sfx_stamp.wav", sf + 48, 0.46))
 
     for idx, (fn, frame_num, vol) in enumerate(cues, start=2):
-        inputs.extend(["-i", os.path.join(AUDIO_DIR, fn)])
+        fpath = os.path.join(AUDIO_DIR, fn)
+        if not os.path.exists(fpath):
+            continue
+        inputs.extend(["-i", fpath])
         ms = int((frame_num / FPS) * 1000)
         lbl = f"[s{idx}]"
-        parts.append(f"[{idx}:a]aresample=44100,aformat=channel_layouts=stereo,volume={vol},adelay={ms}|{ms}{lbl}")
+        parts.append(f"[{idx}:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=65,volume={vol},adelay={ms}|{ms}{lbl}")
         labels.append(lbl)
 
-    parts.append(f"{''.join(labels)}amix=inputs={len(labels)}:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.95[out]")
     out_wav = os.path.join(OUT_DIR, f"{vid}_mix.wav")
-    subprocess.run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(parts), "-map", "[out]", "-t", f"{total_sec:.3f}", out_wav], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    print(f"Mixed {out_wav}")
+    master_audio_two_pass(inputs, parts, labels, total_sec, out_wav, sr=SR, target_i=-14.0, target_tp=-1.5, target_lra=5.5)
 
 
 def fetch_archival_images():
@@ -245,11 +257,18 @@ def fetch_archival_images():
 
 
 async def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", default="", help="Comma-separated video ids to process (default: all)")
+    args = ap.parse_args()
+    targets = {x.strip() for x in args.only.split(",") if x.strip()}
     gen_shared_sfx_and_beds(44.0)
     for vid, cfg in SCRIPTS.items():
+        if targets and vid not in targets:
+            continue
         total_sec, beats = await gen_vo(vid, cfg)
         mix_audio(vid, total_sec, beats)
-    fetch_archival_images()
+    if not targets:
+        fetch_archival_images()
 
 
 if __name__ == "__main__":

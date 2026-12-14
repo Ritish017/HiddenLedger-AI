@@ -3,16 +3,13 @@ import json
 import math
 import os
 import struct
-import subprocess
 import wave
-import edge_tts
+from audio_master_utils import FPS, SR, generate_edge_tts_trimmed, master_audio_two_pass
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AUDIO_DIR = os.path.join(BASE_DIR, "public", "audio")
 SRC_DATA_DIR = os.path.join(BASE_DIR, "src", "data")
 OUT_DIR = os.path.join(BASE_DIR, "out")
-FPS = 30.0
-SR = 48000
 
 CFG = {
     "id": "v9_knight_capital",
@@ -91,16 +88,7 @@ async def gen_vo():
     os.makedirs(SRC_DATA_DIR, exist_ok=True)
     full_text = " ".join(b["text"] for b in CFG["beats"])
     out_mp3 = os.path.join(AUDIO_DIR, f"{CFG['id']}_vo.mp3")
-    comm = edge_tts.Communicate(full_text, CFG["voice"], rate=CFG["rate"], boundary="WordBoundary")
-    words = []
-    with open(out_mp3, "wb") as f:
-        async for ch in comm.stream():
-            if ch["type"] == "audio":
-                f.write(ch["data"])
-            elif ch["type"] == "WordBoundary":
-                s = ch["offset"] / 10_000_000.0
-                d = ch["duration"] / 10_000_000.0
-                words.append({"word": ch["text"], "start": round(s, 3), "end": round(s + d, 3)})
+    words = await generate_edge_tts_trimmed(full_text, CFG["voice"], CFG["rate"], out_mp3)
 
     # Group into punchy 2-3 word captions for safe center box
     pills, buf = [], []
@@ -185,16 +173,8 @@ def mix_audio(bed_path: str, total_sec: float, beats: list):
         parts.append(f"[{idx}:a]aresample={SR},aformat=channel_layouts=stereo,highpass=f=65,volume={vol},adelay={ms}|{ms}{lbl}")
         labels.append(lbl)
 
-    parts.append(
-        f"{''.join(labels)}amix=inputs={len(labels)}:duration=first:dropout_transition=0:normalize=0,"
-        "loudnorm=I=-13.2:TP=-1.0:LRA=5.5[out]"
-    )
     out_wav = os.path.join(OUT_DIR, f"{CFG['id']}_mix.wav")
-    subprocess.run(
-        ["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(parts), "-map", "[out]", "-ar", str(SR), "-t", f"{total_sec:.3f}", out_wav],
-        check=True,
-    )
-    print("Mastered broadcast mix (-13.2 LUFS / 48 kHz):", out_wav)
+    master_audio_two_pass(inputs, parts, labels, total_sec, out_wav, sr=SR, target_i=-14.0, target_tp=-1.5, target_lra=5.5)
 
 
 async def main():

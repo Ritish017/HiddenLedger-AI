@@ -1,630 +1,630 @@
 {
-  "totalDurationSec": 28.731,
-  "durationInFrames": 862,
+  "totalDurationSec": 28.547,
+  "durationInFrames": 856,
   "beats": [
     {
       "id": "hook",
       "start": 0.0,
-      "end": 6.309
+      "end": 6.124
     },
     {
       "id": "deploy",
-      "start": 6.309,
-      "end": 13.052
+      "start": 6.124,
+      "end": 12.867
     },
     {
       "id": "glitch",
-      "start": 13.052,
-      "end": 18.932
+      "start": 12.867,
+      "end": 18.748
     },
     {
       "id": "burn",
-      "start": 18.932,
-      "end": 25.648
+      "start": 18.748,
+      "end": 25.463
     },
     {
       "id": "loop_bridge",
-      "start": 25.648,
-      "end": 28.731
+      "start": 25.463,
+      "end": 28.547
     }
   ],
   "pills": [
     {
       "text": "Your firm is",
-      "start": 0.095,
-      "end": 0.675
+      "start": 0.0,
+      "end": 0.491
     },
     {
       "text": "bleeding a hundred",
-      "start": 0.686,
-      "end": 1.425
+      "start": 0.502,
+      "end": 1.241
     },
     {
       "text": "sixty-three thousand dollars",
-      "start": 1.448,
-      "end": 2.8
+      "start": 1.264,
+      "end": 2.616
     },
     {
       "text": "every single second",
-      "start": 2.811,
-      "end": 3.698
+      "start": 2.627,
+      "end": 3.514
     },
     {
       "text": "because one server",
-      "start": 3.97,
-      "end": 4.857
+      "start": 3.786,
+      "end": 4.673
     },
     {
       "text": "skipped a single",
-      "start": 4.88,
-      "end": 5.55
+      "start": 4.695,
+      "end": 5.366
     },
     {
       "text": "click",
-      "start": 5.573,
-      "end": 5.914
+      "start": 5.389,
+      "end": 5.729
     },
     {
       "text": "At nine thirty",
-      "start": 6.705,
-      "end": 7.364
+      "start": 6.52,
+      "end": 7.179
     },
     {
       "text": "A.M. Knight Capital",
-      "start": 7.386,
-      "end": 8.477
+      "start": 7.202,
+      "end": 8.293
     },
     {
       "text": "accidentally deployed legacy",
-      "start": 8.5,
-      "end": 9.807
+      "start": 8.316,
+      "end": 9.623
     },
     {
       "text": "code called PowerPeg",
-      "start": 9.83,
-      "end": 10.784
+      "start": 9.645,
+      "end": 10.6
     },
     {
       "text": "across seven of",
-      "start": 10.807,
-      "end": 11.477
+      "start": 10.623,
+      "end": 11.293
     },
     {
       "text": "its eight trading",
-      "start": 11.489,
-      "end": 12.148
+      "start": 11.304,
+      "end": 11.964
     },
     {
       "text": "servers",
-      "start": 12.17,
-      "end": 12.648
+      "start": 11.986,
+      "end": 12.464
     },
     {
       "text": "The eighth blade",
-      "start": 13.455,
-      "end": 14.08
+      "start": 13.27,
+      "end": 13.895
     },
     {
       "text": "woke up a",
-      "start": 14.102,
-      "end": 14.5
+      "start": 13.918,
+      "end": 14.316
     },
     {
       "text": "retired test flag",
-      "start": 14.523,
-      "end": 15.489
+      "start": 14.339,
+      "end": 15.304
     },
     {
       "text": "and flooded the",
-      "start": 15.5,
-      "end": 16.034
+      "start": 15.316,
+      "end": 15.85
     },
     {
       "text": "New York Stock",
-      "start": 16.057,
-      "end": 16.693
+      "start": 15.873,
+      "end": 16.509
     },
     {
       "text": "Exchange with millions",
-      "start": 16.716,
-      "end": 17.716
+      "start": 16.532,
+      "end": 17.532
     },
     {
       "text": "of blind orders",
-      "start": 17.739,
-      "end": 18.534
+      "start": 17.554,
+      "end": 18.35
     },
     {
       "text": "In just forty-five",
-      "start": 19.33,
-      "end": 20.159
+      "start": 19.145,
+      "end": 19.975
     },
     {
       "text": "minutes engineers burned",
-      "start": 20.182,
-      "end": 21.352
+      "start": 19.998,
+      "end": 21.168
     },
     {
       "text": "four hundred forty",
-      "start": 21.375,
-      "end": 22.148
+      "start": 21.191,
+      "end": 21.964
     },
     {
       "text": "million dollars and",
-      "start": 22.159,
-      "end": 22.977
+      "start": 21.975,
+      "end": 22.793
     },
     {
       "text": "wiped out four",
-      "start": 23.0,
-      "end": 23.614
+      "start": 22.816,
+      "end": 23.429
     },
     {
       "text": "times the company's",
-      "start": 23.625,
-      "end": 24.511
+      "start": 23.441,
+      "end": 24.327
     },
     {
       "text": "yearly profit",
-      "start": 24.534,
-      "end": 25.25
+      "start": 24.35,
+      "end": 25.066
     },
     {
       "text": "One missed deployment",
-      "start": 26.045,
-      "end": 26.989
+      "start": 25.861,
+      "end": 26.804
     },
     {
       "text": "check is the",
-      "start": 27.0,
-      "end": 27.466
+      "start": 26.816,
+      "end": 27.282
     },
     {
       "text": "exact reason why",
-      "start": 27.489,
-      "end": 28.591
+      "start": 27.304,
+      "end": 28.407
     }
   ],
   "words": [
     {
       "word": "Your",
-      "start": 0.095,
-      "end": 0.3
+      "start": 0.0,
+      "end": 0.116
     },
     {
       "word": "firm",
-      "start": 0.323,
-      "end": 0.539
+      "start": 0.139,
+      "end": 0.354
     },
     {
       "word": "is",
-      "start": 0.561,
-      "end": 0.675
+      "start": 0.377,
+      "end": 0.491
     },
     {
       "word": "bleeding",
-      "start": 0.686,
-      "end": 1.027
+      "start": 0.502,
+      "end": 0.843
     },
     {
       "word": "a",
-      "start": 1.05,
-      "end": 1.095
+      "start": 0.866,
+      "end": 0.911
     },
     {
       "word": "hundred",
-      "start": 1.107,
-      "end": 1.425
+      "start": 0.923,
+      "end": 1.241
     },
     {
       "word": "sixty-three",
-      "start": 1.448,
-      "end": 1.993
+      "start": 1.264,
+      "end": 1.809
     },
     {
       "word": "thousand",
-      "start": 2.016,
-      "end": 2.402
+      "start": 1.832,
+      "end": 2.218
     },
     {
       "word": "dollars",
-      "start": 2.425,
-      "end": 2.8
+      "start": 2.241,
+      "end": 2.616
     },
     {
       "word": "every",
-      "start": 2.811,
-      "end": 3.016
+      "start": 2.627,
+      "end": 2.832
     },
     {
       "word": "single",
-      "start": 3.039,
-      "end": 3.334
+      "start": 2.854,
+      "end": 3.15
     },
     {
       "word": "second",
-      "start": 3.357,
-      "end": 3.698
+      "start": 3.173,
+      "end": 3.514
     },
     {
       "word": "because",
-      "start": 3.97,
-      "end": 4.266
+      "start": 3.786,
+      "end": 4.082
     },
     {
       "word": "one",
-      "start": 4.289,
-      "end": 4.493
+      "start": 4.104,
+      "end": 4.309
     },
     {
       "word": "server",
-      "start": 4.516,
-      "end": 4.857
+      "start": 4.332,
+      "end": 4.673
     },
     {
       "word": "skipped",
-      "start": 4.88,
-      "end": 5.141
+      "start": 4.695,
+      "end": 4.957
     },
     {
       "word": "a",
-      "start": 5.164,
-      "end": 5.22
+      "start": 4.979,
+      "end": 5.036
     },
     {
       "word": "single",
-      "start": 5.243,
-      "end": 5.55
+      "start": 5.059,
+      "end": 5.366
     },
     {
       "word": "click",
-      "start": 5.573,
-      "end": 5.914
+      "start": 5.389,
+      "end": 5.729
     },
     {
       "word": "At",
-      "start": 6.705,
-      "end": 6.886
+      "start": 6.52,
+      "end": 6.702
     },
     {
       "word": "nine",
-      "start": 6.909,
-      "end": 7.091
+      "start": 6.725,
+      "end": 6.907
     },
     {
       "word": "thirty",
-      "start": 7.114,
-      "end": 7.364
+      "start": 6.929,
+      "end": 7.179
     },
     {
       "word": "A.M.",
-      "start": 7.386,
-      "end": 7.693
+      "start": 7.202,
+      "end": 7.509
     },
     {
       "word": "Knight",
-      "start": 7.875,
-      "end": 8.045
+      "start": 7.691,
+      "end": 7.861
     },
     {
       "word": "Capital",
-      "start": 8.068,
-      "end": 8.477
+      "start": 7.884,
+      "end": 8.293
     },
     {
       "word": "accidentally",
-      "start": 8.5,
-      "end": 9.045
+      "start": 8.316,
+      "end": 8.861
     },
     {
       "word": "deployed",
-      "start": 9.068,
-      "end": 9.432
+      "start": 8.884,
+      "end": 9.248
     },
     {
       "word": "legacy",
-      "start": 9.455,
-      "end": 9.807
+      "start": 9.27,
+      "end": 9.623
     },
     {
       "word": "code",
-      "start": 9.83,
-      "end": 10.045
+      "start": 9.645,
+      "end": 9.861
     },
     {
       "word": "called",
-      "start": 10.068,
-      "end": 10.295
+      "start": 9.884,
+      "end": 10.111
     },
     {
       "word": "PowerPeg",
-      "start": 10.307,
-      "end": 10.784
+      "start": 10.123,
+      "end": 10.6
     },
     {
       "word": "across",
-      "start": 10.807,
-      "end": 11.114
+      "start": 10.623,
+      "end": 10.929
     },
     {
       "word": "seven",
-      "start": 11.136,
-      "end": 11.386
+      "start": 10.952,
+      "end": 11.202
     },
     {
       "word": "of",
-      "start": 11.409,
-      "end": 11.477
+      "start": 11.225,
+      "end": 11.293
     },
     {
       "word": "its",
-      "start": 11.489,
-      "end": 11.625
+      "start": 11.304,
+      "end": 11.441
     },
     {
       "word": "eight",
-      "start": 11.648,
-      "end": 11.773
+      "start": 11.464,
+      "end": 11.589
     },
     {
       "word": "trading",
-      "start": 11.795,
-      "end": 12.148
+      "start": 11.611,
+      "end": 11.964
     },
     {
       "word": "servers",
-      "start": 12.17,
-      "end": 12.648
+      "start": 11.986,
+      "end": 12.464
     },
     {
       "word": "The",
-      "start": 13.455,
-      "end": 13.591
+      "start": 13.27,
+      "end": 13.407
     },
     {
       "word": "eighth",
-      "start": 13.614,
-      "end": 13.818
+      "start": 13.429,
+      "end": 13.634
     },
     {
       "word": "blade",
-      "start": 13.83,
-      "end": 14.08
+      "start": 13.645,
+      "end": 13.895
     },
     {
       "word": "woke",
-      "start": 14.102,
-      "end": 14.318
+      "start": 13.918,
+      "end": 14.134
     },
     {
       "word": "up",
-      "start": 14.341,
-      "end": 14.443
+      "start": 14.157,
+      "end": 14.259
     },
     {
       "word": "a",
-      "start": 14.455,
-      "end": 14.5
+      "start": 14.27,
+      "end": 14.316
     },
     {
       "word": "retired",
-      "start": 14.523,
-      "end": 14.955
+      "start": 14.339,
+      "end": 14.77
     },
     {
       "word": "test",
-      "start": 14.977,
-      "end": 15.205
+      "start": 14.793,
+      "end": 15.02
     },
     {
       "word": "flag",
-      "start": 15.227,
-      "end": 15.489
+      "start": 15.043,
+      "end": 15.304
     },
     {
       "word": "and",
-      "start": 15.5,
-      "end": 15.591
+      "start": 15.316,
+      "end": 15.407
     },
     {
       "word": "flooded",
-      "start": 15.614,
-      "end": 15.932
+      "start": 15.429,
+      "end": 15.748
     },
     {
       "word": "the",
-      "start": 15.955,
-      "end": 16.034
+      "start": 15.77,
+      "end": 15.85
     },
     {
       "word": "New",
-      "start": 16.057,
-      "end": 16.182
+      "start": 15.873,
+      "end": 15.998
     },
     {
       "word": "York",
-      "start": 16.193,
-      "end": 16.386
+      "start": 16.009,
+      "end": 16.202
     },
     {
       "word": "Stock",
-      "start": 16.409,
-      "end": 16.693
+      "start": 16.225,
+      "end": 16.509
     },
     {
       "word": "Exchange",
-      "start": 16.716,
-      "end": 17.148
+      "start": 16.532,
+      "end": 16.964
     },
     {
       "word": "with",
-      "start": 17.159,
-      "end": 17.307
+      "start": 16.975,
+      "end": 17.123
     },
     {
       "word": "millions",
-      "start": 17.318,
-      "end": 17.716
+      "start": 17.134,
+      "end": 17.532
     },
     {
       "word": "of",
-      "start": 17.739,
-      "end": 17.83
+      "start": 17.554,
+      "end": 17.645
     },
     {
       "word": "blind",
-      "start": 17.841,
-      "end": 18.125
+      "start": 17.657,
+      "end": 17.941
     },
     {
       "word": "orders",
-      "start": 18.136,
-      "end": 18.534
+      "start": 17.952,
+      "end": 18.35
     },
     {
       "word": "In",
-      "start": 19.33,
-      "end": 19.477
+      "start": 19.145,
+      "end": 19.293
     },
     {
       "word": "just",
-      "start": 19.5,
-      "end": 19.682
+      "start": 19.316,
+      "end": 19.498
     },
     {
       "word": "forty-five",
-      "start": 19.693,
-      "end": 20.159
+      "start": 19.509,
+      "end": 19.975
     },
     {
       "word": "minutes",
-      "start": 20.182,
-      "end": 20.5
+      "start": 19.998,
+      "end": 20.316
     },
     {
       "word": "engineers",
-      "start": 20.67,
-      "end": 21.114
+      "start": 20.486,
+      "end": 20.929
     },
     {
       "word": "burned",
-      "start": 21.136,
-      "end": 21.352
+      "start": 20.952,
+      "end": 21.168
     },
     {
       "word": "four",
-      "start": 21.375,
-      "end": 21.58
+      "start": 21.191,
+      "end": 21.395
     },
     {
       "word": "hundred",
-      "start": 21.591,
-      "end": 21.841
+      "start": 21.407,
+      "end": 21.657
     },
     {
       "word": "forty",
-      "start": 21.864,
-      "end": 22.148
+      "start": 21.679,
+      "end": 21.964
     },
     {
       "word": "million",
-      "start": 22.159,
-      "end": 22.455
+      "start": 21.975,
+      "end": 22.27
     },
     {
       "word": "dollars",
-      "start": 22.477,
-      "end": 22.864
+      "start": 22.293,
+      "end": 22.679
     },
     {
       "word": "and",
-      "start": 22.886,
-      "end": 22.977
+      "start": 22.702,
+      "end": 22.793
     },
     {
       "word": "wiped",
-      "start": 23.0,
-      "end": 23.239
+      "start": 22.816,
+      "end": 23.054
     },
     {
       "word": "out",
-      "start": 23.25,
-      "end": 23.375
+      "start": 23.066,
+      "end": 23.191
     },
     {
       "word": "four",
-      "start": 23.398,
-      "end": 23.614
+      "start": 23.214,
+      "end": 23.429
     },
     {
       "word": "times",
-      "start": 23.625,
-      "end": 23.955
+      "start": 23.441,
+      "end": 23.77
     },
     {
       "word": "the",
-      "start": 23.977,
-      "end": 24.091
+      "start": 23.793,
+      "end": 23.907
     },
     {
       "word": "company's",
-      "start": 24.114,
-      "end": 24.511
+      "start": 23.929,
+      "end": 24.327
     },
     {
       "word": "yearly",
-      "start": 24.534,
-      "end": 24.795
+      "start": 24.35,
+      "end": 24.611
     },
     {
       "word": "profit",
-      "start": 24.818,
-      "end": 25.25
+      "start": 24.634,
+      "end": 25.066
     },
     {
       "word": "One",
-      "start": 26.045,
-      "end": 26.284
+      "start": 25.861,
+      "end": 26.1
     },
     {
       "word": "missed",
-      "start": 26.307,
-      "end": 26.5
+      "start": 26.123,
+      "end": 26.316
     },
     {
       "word": "deployment",
-      "start": 26.523,
-      "end": 26.989
+      "start": 26.339,
+      "end": 26.804
     },
     {
       "word": "check",
-      "start": 27.0,
-      "end": 27.239
+      "start": 26.816,
+      "end": 27.054
     },
     {
       "word": "is",
-      "start": 27.25,
-      "end": 27.364
+      "start": 27.066,
+      "end": 27.179
     },
     {
       "word": "the",
-      "start": 27.386,
-      "end": 27.466
+      "start": 27.202,
+      "end": 27.282
     },
     {
       "word": "exact",
-      "start": 27.489,
-      "end": 27.898
+      "start": 27.304,
+      "end": 27.714
     },
     {
       "word": "reason",
-      "start": 27.909,
-      "end": 28.227
+      "start": 27.725,
+      "end": 28.043
     },
     {
       "word": "why",
-      "start": 28.25,
-      "end": 28.591
+      "start": 28.066,
+      "end": 28.407
     }
   ]
 }

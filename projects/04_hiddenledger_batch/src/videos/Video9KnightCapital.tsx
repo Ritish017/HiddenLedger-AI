@@ -31,11 +31,11 @@ export const Video9KnightCapital: React.FC = () => {
                   style={{ width: '100%', height: '100%', objectFit: 'cover', filter: 'contrast(1.12) saturate(1.1)' }}
                 />
                 <div style={{ position: 'absolute', inset: 0, background: 'radial-gradient(circle at 50% 42%, rgba(239,68,68,0.18), rgba(5,8,13,0.82) 78%)' }} />
-                <div style={{ position: 'absolute', top: 300, left: 72, right: 185 }}>
+                <div style={{ position: 'absolute', top: 300, left: 96, right: 200 }}>
                   <div style={{ fontFamily: monoFont, fontSize: 22, color: '#FCA5A5', letterSpacing: '0.16em' }}>
                     LIVE CAPITAL LOSS // PER SECOND
                   </div>
-                  <div style={{ fontFamily: spaceGrotesk, fontSize: 106, fontWeight: 700, color: '#EF4444', lineHeight: 0.95, marginTop: 10, textShadow: '0 8px 28px #000' }}>
+                  <div style={{ fontFamily: spaceGrotesk, fontSize: 98, fontWeight: 700, color: '#EF4444', lineHeight: 0.95, marginTop: 10, textShadow: '0 8px 28px #000' }}>
                     -${bleed.toLocaleString()}
                   </div>
                 </div>
@@ -192,7 +192,7 @@ export const Video9KnightCapital: React.FC = () => {
                   <div style={{ fontFamily: spaceGrotesk, fontSize: 82, fontWeight: 700, color: '#FFFFFF', lineHeight: 0.96, marginTop: 12, textShadow: '0 8px 26px #000' }}>
                     {orders.toLocaleString()}
                   </div>
-                  <div style={{ fontFamily: monoFont, fontSize: 26, color: '#EF4444', marginTop: 10 }}>BLIND ORDERS FIRED AT ONCE</div>
+                  <div style={{ display: 'inline-block', backgroundColor: 'rgba(6, 10, 16, 0.84)', padding: '6px 14px', borderLeft: '4px solid #EF4444', fontFamily: monoFont, fontSize: 24, color: '#FCA5A5', marginTop: 10 }}>BLIND ORDERS FIRED AT ONCE</div>
                 </div>
               </WhipPanRig>
             );
@@ -317,7 +317,7 @@ export const Video9KnightCapital: React.FC = () => {
         })()}
       </Sequence>
 
-      <FilmGrainAndVignette intensity={0.42} />
+      <FilmGrainAndVignette intensity={0.14} />
       <ServerAlertCaptions cues={timings.pills} />
     </div>
   );

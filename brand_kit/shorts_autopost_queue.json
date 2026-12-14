@@ -3,9 +3,9 @@
     "id": "hiddenledger-01-v9_knight_capital",
     "file": "ready_all_12/01_v9_knight_capital.mp4",
     "scheduled_utc": "2026-12-14T13:00",
-    "title": "One Untested Checkbox Blew $440M in 45 Minutes",
-    "youtube_description": "Imagine watching $163,000 vanish every second while 7 of 8 servers ran fine. The 2012 Knight Capital deployment glitch shook Wall Street in 45 minutes. #KnightCapital #FinanceHistory #Trading",
-    "instagram_caption": "Imagine watching $163,000 vanish every second while 7 of 8 servers ran fine. The 2012 Knight Capital deployment glitch shook Wall Street in 45 minutes.\n\nWould you ever ship production code manually across 8 servers without a checklist? 👇\n\n#financehistory #stockmarket #codingfail #wallstreet #hiddenledger",
+    "title": "7 Servers Updated. 1 Didn't—What Happened Next",
+    "youtube_description": "Knight Capital skipped PowerPeg on 1 of 8 servers in 2012, bleeding $163K/sec on Wall Street. #KnightCapital #WallStreet #CodingFail",
+    "instagram_caption": "Pause at 0:03 — did you catch which server blade caused the $440M glitch? 👇\n\nKnight Capital skipped PowerPeg on 1 of 8 servers in 2012, bleeding $163K/sec on Wall Street.\n\n#knightcapital #wallstreet #codingfail #financehistory #techhistory",
     "platforms": [
       "youtube",
       "instagram"
@@ -16,8 +16,8 @@
     "file": "ready_all_12/02_v3_blockbuster.mp4",
     "scheduled_utc": "2026-12-14T17:00",
     "title": "He Tried to Sell His Startup for $50M—They Laughed",
-    "youtube_description": "A tiny DVD-by-mail startup walked into a Dallas boardroom asking for $50 million. Protecting late fees cost the giant everything within a decade. #BusinessHistory #Entrepreneurship #CaseStudy",
-    "instagram_caption": "A tiny DVD-by-mail startup walked into a Dallas boardroom asking for $50 million. Protecting late fees cost the giant everything within a decade.\n\nHonestly, in 2000 when nobody had fast internet, would you have paid $50M either?\n\n#businessfailure #entrepreneurship #marketinghistory #startupstory #hiddenledger",
+    "youtube_description": "In 2000, Blockbuster laughed Netflix out of a Dallas boardroom over a $50M deal to protect late fees. #Netflix #Blockbuster #BusinessHistory",
+    "instagram_caption": "Be honest: in 2000 with dial-up internet would YOU have paid $50M for Netflix? Yes or No 👇\n\nIn 2000, Blockbuster laughed Netflix out of a Dallas boardroom over a $50M deal to protect late fees.\n\n#netflix #blockbuster #businesshistory #startupstory #businessfailure",
     "platforms": [
       "youtube",
       "instagram"
@@ -27,9 +27,9 @@
     "id": "hiddenledger-03-v4_swift",
     "file": "ready_all_12/03_v4_swift.mp4",
     "scheduled_utc": "2026-12-14T23:00",
-    "title": "How One Misspelled Word Stopped a $951M Bank Heist",
-    "youtube_description": "Hackers already held the keys to nearly $1 billion in central bank reserves. One tiny five-letter spelling error triggered an alarm that saved almost $870M. #CyberHeist #FinanceHistory #Banking",
-    "instagram_caption": "Hackers already held the keys to nearly $1 billion in central bank reserves. One tiny five-letter spelling error triggered an alarm that saved almost $870M.\n\nLosing $870,000,000 because you typed 'Fandation' instead of 'Foundation' — worst typo in history?\n\n#cyberheist #financehistory #bankheist #untoldstories #hiddenledger",
+    "title": "The 5-Letter Typo That Set Off a $1B Bank Alarm",
+    "youtube_description": "Hackers hijacked Bangladesh Bank SWIFT codes to drain $951M from the NY Fed until one misspelled word stopped them. #SWIFT #CyberHeist #Banking",
+    "instagram_caption": "Wait for 0:17 — one misspelled letter cost hackers $870M. Best or worst typo ever? 👇\n\nHackers hijacked Bangladesh Bank SWIFT codes to drain $951M from the NY Fed until one misspelled word stopped them.\n\n#cyberheist #bankheist #financehistory #swift #untoldstories",
     "platforms": [
       "youtube",
       "instagram"
@@ -39,9 +39,9 @@
     "id": "hiddenledger-04-mariner1_typo_reel",
     "file": "ready_all_12/04_mariner1_typo_reel.mp4",
     "scheduled_utc": "2026-12-15T13:00",
-    "title": "A Single Missing Line Vaporized an $18.5M Rocket",
-    "youtube_description": "Two hundred ninety seconds after liftoff toward Venus, an $18.5M rocket veered off course and had to be destroyed. One missing mathematical overbar changed software history. #NASA #SpaceHistory #Engineering",
-    "instagram_caption": "Two hundred ninety seconds after liftoff toward Venus, an $18.5M rocket veered off course and had to be destroyed. One missing mathematical overbar changed software history.\n\nOne horizontal line above the letter R cost $18.5M in 1962 — what's the smallest bug you've ever shipped?\n\n#spacehistory #nasa #engineeringfails #coding #hiddenledger",
+    "title": "The Missing Pencil Stroke That Doomed a NASA Rocket",
+    "youtube_description": "NASA destroyed Mariner 1 just 293 seconds after launch—not from a hyphen, but a missing mathematical overbar. #Mariner1 #NASA #Engineering",
+    "instagram_caption": "Hyphen or overbar — what's the smallest bug you've ever seen break production? 👇\n\nNASA destroyed Mariner 1 just 293 seconds after launch—not from a hyphen, but a missing mathematical overbar.\n\n#nasa #mariner1 #engineeringfails #spacehistory #codingbug",
     "platforms": [
       "youtube",
       "instagram"
@@ -51,9 +51,9 @@
     "id": "hiddenledger-05-v6_barings",
     "file": "ready_all_12/05_v6_barings.mp4",
     "scheduled_utc": "2026-12-15T17:00",
-    "title": "The Secret Account That Sold a 233-Year-Old Bank for £1",
-    "youtube_description": "One young Singapore trader controlled both the desk and the back office. Hidden losses inside error account 88888 silently crossed $1.3B and ended a 233-year dynasty. #Banking #FinanceHistory #StockMarket",
-    "instagram_caption": "One young Singapore trader controlled both the desk and the back office. Hidden losses inside error account 88888 silently crossed $1.3B and ended a 233-year dynasty.\n\nAccount '88888' buried $1.3 Billion until a 233-year-old British bank sold for £1. How did nobody check?\n\n#financehistory #bankcollapse #stockmarket #wallstreet #truecrime",
+    "title": "The Secret Account Inside a 233-Year-Old Bank",
+    "youtube_description": "Nick Leeson hid $1.3B in Barings Bank losses inside secret account 88888 with zero oversight before its 1995 collapse. #BaringsBank #NickLeeson #Finance",
+    "instagram_caption": "One trader controlled trading AND auditing at Barings. Inside job or pure negligence? 👇\n\nNick Leeson hid $1.3B in Barings Bank losses inside secret account 88888 with zero oversight before its 1995 collapse.\n\n#baringsbank #nickleeson #financehistory #bankcollapse #truecrime",
     "platforms": [
       "youtube",
       "instagram"
@@ -63,9 +63,9 @@
     "id": "hiddenledger-06-eiffel_heist_reel",
     "file": "ready_all_12/06_eiffel_heist_reel.mp4",
     "scheduled_utc": "2026-12-15T23:00",
-    "title": "The Con Artist Who Sold the Eiffel Tower Twice",
-    "youtube_description": "A Parisian scrap dealer paid a suitcase of cash believing the city wanted 7,300 tons of iron torn down quietly. A month later, the con artist came back for round two. #History #TrueCrime #Paris",
-    "instagram_caption": "A Parisian scrap dealer paid a suitcase of cash believing the city wanted 7,300 tons of iron torn down quietly. A month later, the con artist came back for round two.\n\nHe literally sold the Eiffel Tower, waited a month, and came back to sell it a SECOND time. Genius or insane?\n\n#historyfacts #conartist #paris #truecrime #crazyhistory",
+    "title": "The Con Artist Who Actually Sold the Eiffel Tower",
+    "youtube_description": "Victor Lustig forged French government papers to sell 7,300 tons of the Eiffel Tower for scrap—and came back again. #EiffelTower #VictorLustig #ConArtist",
+    "instagram_caption": "Would you ever tell police you bought the Eiffel Tower—or stay quiet like the buyer? 👇\n\nVictor Lustig forged French government papers to sell 7,300 tons of the Eiffel Tower for scrap—and came back again.\n\n#victorlustig #eiffeltower #conartist #paris #truecrime",
     "platforms": [
       "youtube",
       "instagram"
@@ -76,8 +76,8 @@
     "file": "ready_all_12/07_v1_mars.mp4",
     "scheduled_utc": "2026-12-16T13:00",
     "title": "Two Teams Used Different Rulers—Then This Crashed",
-    "youtube_description": "After a 9-month voyage to Mars, a $125M orbiter vanished in thin atmosphere because one lab sent pound-seconds to software expecting metric newtons. #NASA #Engineering #ScienceHistory",
-    "instagram_caption": "After a 9-month voyage to Mars, a $125M orbiter vanished in thin atmosphere because one lab sent pound-seconds to software expecting metric newtons.\n\nImperial pounds vs. metric newtons burned $125M above Mars. Why hasn't the world picked one system yet?\n\n#nasa #engineeringfails #metric #spacefacts #sciencehistory",
+    "youtube_description": "NASA lost the $125M Mars Climate Orbiter after Lockheed Martin sent imperial pounds to metric software. #MarsClimateOrbiter #NASA #SpaceHistory",
+    "instagram_caption": "Metric vs Imperial burned $125M above Mars. Why does the US still refuse to switch? 👇\n\nNASA lost the $125M Mars Climate Orbiter after Lockheed Martin sent imperial pounds to metric software.\n\n#nasa #mars #engineeringfails #metric #spacehistory",
     "platforms": [
       "youtube",
       "instagram"
@@ -87,9 +87,9 @@
     "id": "hiddenledger-08-v5_vermeer",
     "file": "ready_all_12/08_v5_vermeer.mp4",
     "scheduled_utc": "2026-12-16T17:00",
-    "title": "He Proved His Innocence by Faking a Masterpiece",
-    "youtube_description": "Facing execution for selling national art to Hermann Goring, a Dutch painter asked judges for a canvas and badger brushes in court to reveal the greatest forgery of WWII. #ArtHistory #WW2 #TrueCrime",
-    "instagram_caption": "Facing execution for selling national art to Hermann Goring, a Dutch painter asked judges for a canvas and badger brushes in court to reveal the greatest forgery of WWII.\n\nHe escaped the gallows by painting a fake masterpiece in front of the judge. Genius or criminal?\n\n#arthistory #ww2history #truecrime #crazyhistory #storytime",
+    "title": "Why This Painter Begged to Forge Art in Court",
+    "youtube_description": "Facing death for selling a Vermeer to Hermann Goring, Han van Meegeren proved in court it was a Bakelite fake. #Vermeer #ArtForgery #WW2History",
+    "instagram_caption": "He forged art to trick Nazis and beat the gallows—hero or con man? Pick a side 👇\n\nFacing death for selling a Vermeer to Hermann Goring, Han van Meegeren proved in court it was a Bakelite fake.\n\n#vermeer #arthistory #ww2history #artforgery #truecrime",
     "platforms": [
       "youtube",
       "instagram"
@@ -99,9 +99,9 @@
     "id": "hiddenledger-09-million_pixels_reel",
     "file": "ready_all_12/09_million_pixels_reel.mp4",
     "scheduled_utc": "2026-12-16T23:00",
-    "title": "How a Broke Student Sold 1,000,000 Pixels for $1M",
-    "youtube_description": "To pay tuition without loans, a 21-year-old built a 1,000-by-1,000 pixel webpage and sold each tiny square for $1. BBC, CNN, and major brands fought for the final pixels. #InternetHistory #BusinessStory #2005",
-    "instagram_caption": "To pay tuition without loans, a 21-year-old built a 1,000-by-1,000 pixel webpage and sold each tiny square for $1. BBC, CNN, and major brands fought for the final pixels.\n\nWould anyone click a static 1,000,000-pixel ad grid if someone launched it today?\n\n#internethistory #entrepreneurship #businessstories #nostalgia #marketing",
+    "title": "A Broke Student Sold Blank Squares for $1 Each...",
+    "youtube_description": "Alex Tew launched The Million Dollar Homepage in 2005, turning a 1,000x1,000 pixel grid into $1M+ for tuition. #MillionDollarHomepage #Startup #Marketing",
+    "instagram_caption": "If someone launched a 1,000,000-pixel ad wall today would it make $1,000 or flop? 👇\n\nAlex Tew launched The Million Dollar Homepage in 2005, turning a 1,000x1,000 pixel grid into $1M+ for tuition.\n\n#milliondollarhomepage #internethistory #entrepreneurship #startupstory #marketing",
     "platforms": [
       "youtube",
       "instagram"
@@ -112,8 +112,8 @@
     "file": "ready_all_12/10_v7_kodak.mp4",
     "scheduled_utc": "2026-12-17T13:00",
     "title": "They Secretly Built This in 1975—Then Locked It Up",
-    "youtube_description": "An engineer built a working digital prototype out of toaster parts and a cassette tape in 1975. Terrified of cannibalizing film rolls, executives buried it for decades. #TechHistory #BusinessCase #Innovation",
-    "instagram_caption": "An engineer built a working digital prototype out of toaster parts and a cassette tape in 1975. Terrified of cannibalizing film rolls, executives buried it for decades.\n\nKodak invented digital photography in 1975 and locked it away. Why do giant companies fear their own inventions?\n\n#techhistory #innovation #businessfailure #marketinghistory #untoldhistory",
+    "youtube_description": "Steven Sasson built Kodak's first 0.01MP digital camera out of toaster parts in 1975—and executives buried it. #Kodak #StevenSasson #BusinessHistory",
+    "instagram_caption": "Blockbuster passed on Netflix; Kodak buried digital cameras. Which fumble was worse? 👇\n\nSteven Sasson built Kodak's first 0.01MP digital camera out of toaster parts in 1975—and executives buried it.\n\n#kodak #techhistory #businessfailure #innovation #untoldhistory",
     "platforms": [
       "youtube",
       "instagram"
@@ -123,9 +123,9 @@
     "id": "hiddenledger-11-v2_redsquare",
     "file": "ready_all_12/11_v2_redsquare.mp4",
     "scheduled_utc": "2026-12-17T17:00",
-    "title": "A 19-Year-Old Flew Straight Through Soviet Defense",
-    "youtube_description": "With less than 40 hours of flight experience, a German teenager rented a Cessna, flew 750 km through Cold War radar, and touched down right beside Moscow's Red Square. #ColdWar #Aviation #History",
-    "instagram_caption": "With less than 40 hours of flight experience, a German teenager rented a Cessna, flew 750 km through Cold War radar, and touched down right beside Moscow's Red Square.\n\nHow did a 19-year-old pilot in a Cessna get mistaken for friendly by Soviet jets and land near Red Square?\n\n#coldwar #aviationhistory #historyfacts #untoldstories #documentary",
+    "title": "Why Soviet Fighter Jets Let This Teenager Land",
+    "youtube_description": "German teen Mathias Rust flew a Cessna 750 km past Soviet radar and landed beside Moscow's Red Square in 1987. #MathiasRust #ColdWar #AviationHistory",
+    "instagram_caption": "40 hours of flight time and he parked beside the Kremlin. Ballsy or pure luck? 👇\n\nGerman teen Mathias Rust flew a Cessna 750 km past Soviet radar and landed beside Moscow's Red Square in 1987.\n\n#mathiasrust #coldwar #aviationhistory #untoldstories #historyfacts",
     "platforms": [
       "youtube",
       "instagram"
@@ -135,9 +135,9 @@
     "id": "hiddenledger-12-v8_flashcrash",
     "file": "ready_all_12/12_v8_flashcrash.mp4",
     "scheduled_utc": "2026-12-17T23:00",
-    "title": "How One Bedroom Trader Erased $1 Trillion in 36 Min",
-    "youtube_description": "Operating from a suburban bedroom in West London, one lone futures trader spooked Wall Street's automated algorithms and wiped nearly $1 trillion in 36 chaotic minutes. #WallStreet #FlashCrash #Trading",
-    "instagram_caption": "Operating from a suburban bedroom in West London, one lone futures trader spooked Wall Street's automated algorithms and wiped nearly $1 trillion in 36 chaotic minutes.\n\nOne trader in sweatpants wiped $1 Trillion off US markets from his parents' bedroom — how fragile was Wall Street?\n\n#stockmarket #flashcrash #tradinghistory #wallstreet #financehistory",
+    "title": "One Bedroom Computer Almost Broke Wall Street",
+    "youtube_description": "From his West London bedroom, Navinder Singh Sarao spoofed futures orders to trigger the 2010 Flash Crash. #FlashCrash #WallStreet #TradingHistory",
+    "instagram_caption": "He wiped $1T in sweatpants and drove a hatchback. Trading genius or market fraud? 👇\n\nFrom his West London bedroom, Navinder Singh Sarao spoofed futures orders to trigger the 2010 Flash Crash.\n\n#flashcrash #wallstreet #tradinghistory #stockmarket #financehistory",
     "platforms": [
       "youtube",
       "instagram"

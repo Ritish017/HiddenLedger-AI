@@ -1,13 +1,14 @@
 """Pre-mix voiceover, music underscore, and frame-exact SFX cues into out/master_mix.wav.
 
 Broadcast-grade pipeline (48 kHz stereo, dialogue HPF + presence, sidechain music ducking
-with 1-3 kHz pocket carve, sub-cleaned SFX, and EBU R128 -13.2 LUFS / -1.0 dBTP loudnorm).
+with 1-3 kHz pocket carve, sub-cleaned SFX, and 2-pass linear EBU R128 -14.0 LUFS / -1.5 dBTP).
 
 Usage:
     python scripts/mix_master_audio.py [path/to/cues.json]
 """
 import json
 import os
+import re
 import subprocess
 import sys
 
@@ -88,23 +89,36 @@ def main():
             mix_labels.append(lbl)
             idx += 1
 
-    filter_parts.append(
-        f"{''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:dropout_transition=0:normalize=0,"
-        "loudnorm=I=-13.2:TP=-1.0:LRA=6[out]"
-    )
-
+    pre_wav = os.path.join(out_dir, "master_mix.premix.wav")
     out_wav = os.path.join(out_dir, "master_mix.wav")
-    cmd = [
-        "ffmpeg", "-y",
-        *inputs,
-        "-filter_complex", ";".join(filter_parts),
-        "-map", "[out]",
-        "-ar", str(SR),
-        "-t", f"{total_sec:.3f}",
-        out_wav,
-    ]
-    subprocess.run(cmd, check=True)
-    print("Mixed master audio (-13.2 LUFS / 48 kHz):", out_wav)
+    filter_parts.append(
+        f"{''.join(mix_labels)}amix=inputs={len(mix_labels)}:duration=first:dropout_transition=0:normalize=0[pre]"
+    )
+    subprocess.run(
+        ["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(filter_parts), "-map", "[pre]", "-ar", str(SR), "-ac", "2", "-t", f"{total_sec:.3f}", pre_wav],
+        check=True,
+    )
+    p1 = subprocess.run(
+        ["ffmpeg", "-hide_banner", "-i", pre_wav, "-af", "loudnorm=I=-14.0:TP=-1.5:LRA=5.5:print_format=json", "-f", "null", "-"],
+        capture_output=True, text=True, check=True,
+    )
+    m_json = re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", p1.stderr, re.S)
+    if m_json:
+        st = json.loads(m_json.group(0))
+        ln = (
+            f"loudnorm=I=-14.0:TP=-1.5:LRA=5.5:linear=true:"
+            f"measured_I={st['input_i']}:measured_TP={st['input_tp']}:"
+            f"measured_LRA={st['input_lra']}:measured_thresh={st['input_thresh']}:offset={st['target_offset']},aresample={SR}"
+        )
+    else:
+        ln = f"loudnorm=I=-14.0:TP=-1.5:LRA=5.5,aresample={SR}"
+    subprocess.run(
+        ["ffmpeg", "-y", "-i", pre_wav, "-af", ln, "-ar", str(SR), "-ac", "2", "-c:a", "pcm_s16le", "-t", f"{total_sec:.3f}", out_wav],
+        check=True,
+    )
+    if os.path.exists(pre_wav):
+        os.remove(pre_wav)
+    print("Mixed 2-pass broadcast master (-14.0 LUFS / -1.5 dBTP / 48 kHz):", out_wav)
 
 
 if __name__ == "__main__":

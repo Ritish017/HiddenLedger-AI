@@ -8,8 +8,19 @@ Distilled from primary metadata/transcript audits (`@MagnatesMedia`, `@HowMoneyW
 
 | Platform | Primary Breakout Gates | Target Benchmark |
 |---|---|---|
-| **YouTube Shorts** | **Viewed vs. Swiped Away (VVSA)** + **APV on Engaged Views** | `>= 70–85%` Viewed; `>= 80–90%` APV (`25–38s`) or **`105–125%+`** via syntactic infinite loop |
-| **Instagram Reels** | **Watch Time**, **Sends per Reach (DM Shares)**, **Likes per Reach**, **3s Hold Rate** | `>= 60–65%+` 3s hold; high DM-share paradoxes; `4:5`/`3:4` centered grid covers |
+| **YouTube Shorts** | **Viewed vs. Swiped Away (VVSA)** + **Engaged Views** + **APV** | **March 31, 2025 update:** Any start/replay counts as a **View**, while genuine watches past threshold count as **Engaged Views** (used for YPP & revenue). Target `>= 75–85%` Viewed; `>= 80–90%` APV (`25–38s`) or **`105–125%+`** via syntactic loop |
+| **Instagram Reels** | **Watch Time**, **Sends per Reach (DM Shares)**, **Likes per Reach**, **3s Hold**, **Trial Reels** | `>= 60–65%+` 3s hold; test risky hooks on non-followers via **Trial Reels**; `4:5`/`3:4` centered grid covers |
+
+> **July 15, 2025 YouTube "Inauthentic Content" Rule:** AI voices/TTS are **explicitly permitted**, provided adjacent uploads vary structurally and deliver distinct storytelling—never mass-produced identical templates or `In [YEAR]` clones.
+
+---
+
+## 1B. Container, Color Space, Closed-GOP & Audio Parity (`YouTube Help` + `Meta Graph API`)
+
+- **Color Space & Range:** Set `remotion.config.ts` to `jpeg` + `setJpegQuality(98)` and ALWAYS run `-vf "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p"` + `-pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv` (so full-range JPEG `yuvj420p` / `bt470bg` converts cleanly without BT.601 dark washout or headless PNG timeout).
+- **Closed GOP & Edit Lists:** Force `-profile:v high -level:v 4.1 -g 15 -keyint_min 15 -sc_threshold 0 -bf 2 -flags +cgop` (`0.5s` GOP = YouTube `fps/2` spec & well under Meta's `<= 2s` cap) plus `-movflags +faststart -use_editlist 0`.
+- **Two-Pass Broadcast Audio & Trim:** Trim `edge-tts` opening silence (`190–230 ms`) down to `<= 25 ms` before shifting `WordBoundary` cues; run two-pass linear `loudnorm` at `I=-14.0:TP=-1.5:LRA=5.5` pre-AAC and mux `-c:a aac -b:a 384k -ar 48000` (preventing `96 kHz` `loudnorm` upsampling & `-0.7 dBFS` peak clipping).
+- **Small-Channel `VP9` Trigger:** `1080×1920` on 0-sub channels often gets compressed to blurry `avc1`; optional `1440×2560` (`lanczos` + `-maxrate 24M`) forces YouTube `vp09` while remaining inside Meta's `<= 1920` column limit (keep `Unlisted/Private` 1–2h so VP9 finishes processing before publish).
 
 ---
 

@@ -18,7 +18,9 @@ import json
 import math
 import os
 import random
+import re
 import struct
+import subprocess
 import sys
 import wave
 import edge_tts
@@ -50,21 +52,40 @@ async def generate_voiceover(cfg: dict, audio_dir: str, src_dir: str):
     voice = cfg.get("voice", "en-US-GuyNeural")
     rate = cfg.get("rate", "+6%")
 
+    raw_mp3 = os.path.join(audio_dir, "voiceover.raw.mp3")
     out_mp3 = os.path.join(audio_dir, "voiceover.mp3")
     communicate = edge_tts.Communicate(full_text, voice, rate=rate, boundary="WordBoundary")
     words = []
-    with open(out_mp3, "wb") as f:
+    with open(raw_mp3, "wb") as f:
         async for chunk in communicate.stream():
             if chunk["type"] == "audio":
                 f.write(chunk["data"])
             elif chunk["type"] == "WordBoundary":
                 start_sec = chunk["offset"] / 10_000_000.0
                 dur_sec = chunk["duration"] / 10_000_000.0
-                words.append({
-                    "word": chunk["text"],
-                    "start": round(start_sec, 3),
-                    "end": round(start_sec + dur_sec, 3),
-                })
+                words.append({"word": chunk["text"], "start": start_sec, "end": start_sec + dur_sec})
+
+    # Trim edge-tts opening silence (>40ms) down to 25ms and shift WordBoundary cues
+    sil = subprocess.run(
+        ["ffmpeg", "-hide_banner", "-i", raw_mp3, "-t", "1.5", "-af", "silencedetect=n=-38dB:d=0.04", "-f", "null", "-"],
+        capture_output=True, text=True,
+    )
+    trim_sec = 0.0
+    m_s = re.search(r"silence_start:\s*([0-9.]+)", sil.stderr)
+    m_e = re.search(r"silence_end:\s*([0-9.]+)", sil.stderr)
+    if m_s and m_e and float(m_s.group(1)) <= 0.03 and float(m_e.group(1)) > 0.04:
+        trim_sec = round(float(m_e.group(1)) - 0.025, 4)
+    if trim_sec > 0:
+        subprocess.run(
+            ["ffmpeg", "-y", "-i", raw_mp3, "-ss", f"{trim_sec:.4f}", "-ar", "48000", "-ac", "2", "-c:a", "libmp3lame", "-b:a", "192k", out_mp3],
+            check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+        )
+        os.remove(raw_mp3)
+    else:
+        os.replace(raw_mp3, out_mp3)
+    for w in words:
+        w["start"] = max(0.0, round(w["start"] - trim_sec, 3))
+        w["end"] = max(w["start"] + 0.02, round(w["end"] - trim_sec, 3))
 
     # Group into 2-4 word pill captions, breaking cleanly on speech pauses
     pills, buf = [], []

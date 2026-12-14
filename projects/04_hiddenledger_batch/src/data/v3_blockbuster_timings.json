@@ -1,177 +1,168 @@
 {
-  "totalDurationSec": 29.693,
+  "totalDurationSec": 28.996,
+  "durationInFrames": 870,
   "beats": [
     {
       "id": "hook",
       "start": 0.0,
-      "end": 6.024
+      "end": 5.32
     },
     {
       "id": "meeting",
-      "start": 6.024,
-      "end": 14.819
+      "start": 5.32,
+      "end": 12.09
     },
     {
       "id": "contrast",
-      "start": 14.819,
-      "end": 18.569
+      "start": 12.09,
+      "end": 19.171
     },
     {
       "id": "collapse",
-      "start": 18.569,
-      "end": 25.52
+      "start": 19.171,
+      "end": 25.605
     },
     {
       "id": "twist",
-      "start": 25.52,
-      "end": 29.693
+      "start": 25.605,
+      "end": 28.996
     }
   ],
   "pills": [
     {
-      "text": "In the year",
-      "start": 0.097,
-      "end": 0.529
+      "text": "They laughed a",
+      "start": 0.0,
+      "end": 0.419
     },
     {
-      "text": "2000 Blockbuster had",
-      "start": 0.552,
-      "end": 2.024
+      "text": "struggling startup out",
+      "start": 0.431,
+      "end": 1.406
     },
     {
-      "text": "the chance to",
-      "start": 2.048,
-      "end": 2.538
+      "text": "of the boardroom",
+      "start": 1.417,
+      "end": 2.002
     },
     {
-      "text": "buy Netflix for",
-      "start": 2.55,
-      "end": 3.356
+      "text": "over fifty million",
+      "start": 2.025,
+      "end": 2.885
     },
     {
-      "text": "fifty million dollars",
-      "start": 3.379,
-      "end": 4.419
+      "text": "dollars and sealed",
+      "start": 2.908,
+      "end": 3.871
     },
     {
-      "text": "and laughed them",
-      "start": 4.443,
-      "end": 4.968
+      "text": "their own bankruptcy",
+      "start": 3.894,
+      "end": 4.915
     },
     {
-      "text": "out of the",
-      "start": 4.992,
-      "end": 5.319
+      "text": "While the tiny",
+      "start": 5.725,
+      "end": 6.287
     },
     {
-      "text": "room",
-      "start": 5.33,
-      "end": 5.611
+      "text": "startup bled cash",
+      "start": 6.31,
+      "end": 7.135
     },
     {
-      "text": "Netflix was bleeding",
-      "start": 6.437,
-      "end": 7.488
+      "text": "mailing red envelopes",
+      "start": 7.147,
+      "end": 8.11
     },
     {
-      "text": "cash while Blockbuster",
-      "start": 7.512,
-      "end": 8.832
+      "text": "Blockbuster ruled nine",
+      "start": 8.328,
+      "end": 9.326
     },
     {
-      "text": "ruled nine thousand",
-      "start": 8.855,
-      "end": 9.65
+      "text": "thousand stores and",
+      "start": 9.349,
+      "end": 10.197
     },
     {
-      "text": "stores and eight",
-      "start": 9.661,
-      "end": 10.269
+      "text": "eight hundred million",
+      "start": 10.22,
+      "end": 10.954
     },
     {
-      "text": "hundred million in",
-      "start": 10.292,
-      "end": 11.005
+      "text": "in late fees",
+      "start": 10.966,
+      "end": 11.688
     },
     {
-      "text": "late fees",
-      "start": 11.016,
-      "end": 11.612
+      "text": "Blockbuster protected physical",
+      "start": 12.491,
+      "end": 14.085
     },
     {
-      "text": "Blockbuster bet on",
-      "start": 12.43,
-      "end": 13.446
+      "text": "shelves",
+      "start": 14.096,
+      "end": 14.612
     },
     {
-      "text": "physical shelves",
-      "start": 13.47,
-      "end": 14.404
+      "text": "Netflix ditched late",
+      "start": 15.427,
+      "end": 16.413
     },
     {
-      "text": "Netflix mailed red",
-      "start": 15.234,
-      "end": 16.238
+      "text": "fees forever and",
+      "start": 16.436,
+      "end": 17.227
     },
     {
-      "text": "envelopes and bet",
-      "start": 16.262,
-      "end": 17.103
+      "text": "bet everything on",
+      "start": 17.25,
+      "end": 17.984
     },
     {
-      "text": "everything on streaming",
-      "start": 17.114,
-      "end": 18.154
+      "text": "instant streaming",
+      "start": 18.007,
+      "end": 18.764
     },
     {
       "text": "Ten years later",
-      "start": 18.984,
-      "end": 19.766
+      "start": 19.578,
+      "end": 20.358
     },
     {
-      "text": "Blockbuster filed for",
-      "start": 19.953,
-      "end": 21.063
-    },
-    {
-      "text": "bankruptcy",
-      "start": 21.086,
-      "end": 21.799
+      "text": "Blockbuster went bankrupt",
+      "start": 20.553,
+      "end": 21.94
     },
     {
       "text": "Today Netflix is",
-      "start": 22.617,
-      "end": 23.797
+      "start": 22.755,
+      "end": 23.913
     },
     {
       "text": "worth hundreds of",
-      "start": 23.82,
-      "end": 24.556
+      "start": 23.936,
+      "end": 24.658
     },
     {
       "text": "billions",
-      "start": 24.579,
-      "end": 25.105
+      "start": 24.681,
+      "end": 25.197
     },
     {
-      "text": "Never laugh at",
-      "start": 25.935,
-      "end": 26.6
+      "text": "Protecting short-term late",
+      "start": 26.012,
+      "end": 27.193
     },
     {
-      "text": "a startup trying",
-      "start": 26.624,
-      "end": 27.348
+      "text": "fees is the",
+      "start": 27.216,
+      "end": 27.766
     },
     {
-      "text": "to kill your",
-      "start": 27.372,
-      "end": 27.839
-    },
-    {
-      "text": "late fees",
-      "start": 27.85,
-      "end": 28.493
+      "text": "exact reason why",
+      "start": 27.789,
+      "end": 28.856
     }
   ]
 }

@@ -1,15 +1,17 @@
 {
-  "title": "One Untested Checkbox Blew $440M in 45 Minutes",
-  "description": "Imagine watching $163,000 vanish every second while 7 of 8 servers ran fine. The 2012 Knight Capital deployment glitch shook Wall Street in 45 minutes. #KnightCapital #FinanceHistory #Trading",
+  "title": "7 Servers Updated. 1 Didn't—What Happened Next",
+  "description": "Knight Capital skipped PowerPeg on 1 of 8 servers in 2012, bleeding $163K/sec on Wall Street. #KnightCapital #WallStreet #CodingFail",
   "tags": [
     "Knight Capital",
+    "PowerPeg",
     "finance history",
     "coding bug",
     "Wall Street",
     "trading disaster",
-    "2012",
     "software glitch",
-    "stock market"
+    "documentary shorts",
+    "hiddenledgerai",
+    "true story"
   ],
   "privacyStatus": "private",
   "madeForKids": false,

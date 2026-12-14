@@ -16,56 +16,79 @@ const { fontFamily: montserratFont } = loadMontserrat('normal', { weights: ['700
 export const Video3Blockbuster: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
+  const b1 = Math.round(timings.beats[1].start * fps);
+  const b2 = Math.round(timings.beats[2].start * fps);
+  const b3 = Math.round(timings.beats[3].start * fps);
+  const b4 = Math.round(timings.beats[4].start * fps);
+  const endF = Math.round(timings.totalDurationSec * fps);
 
   return (
     <div style={{ position: 'relative', width: 1080, height: 1920, backgroundColor: '#FAF8F5', overflow: 'hidden' }}>
-      {/* BEAT 1 (0..181): Sunlit 1999 Blockbuster Aisle Dolly Push -> Laughed Out Deal Rip */}
-      <Sequence from={0} durationInFrames={181}>
+      {/* BEAT 1 */}
+      <Sequence from={0} durationInFrames={b1}>
         {(() => {
           const f = frame;
-          if (f < 101) {
-            const dolly = interpolate(f, [0, 101], [1.0, 1.24]);
-            const ticketPop = spring({ frame: Math.max(0, f - 14), fps, config: { damping: 14, stiffness: 220 } });
+          if (f < 33) {
+            const ticketPop = spring({ frame: f, fps, config: { damping: 14, stiffness: 260 } });
             return (
               <div style={{ position: 'absolute', inset: 0 }}>
                 <Img
                   src={staticFile('assets/v3_blockbuster_shelf.jpg')}
-                  style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${dolly})` }}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${interpolate(f, [0, 33], [1.04, 1.18])})` }}
                 />
-                <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, rgba(30,58,138,0.65) 0%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.6) 100%)' }} />
-                {/* Classic Blue & Yellow Blockbuster Membership / Price Tag Ticket */}
+                <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to bottom, rgba(30,58,138,0.72) 0%, rgba(0,0,0,0) 45%, rgba(0,0,0,0.68) 100%)' }} />
                 <div
                   style={{
                     position: 'absolute',
-                    top: 190,
-                    left: 84,
-                    right: 84,
+                    top: 295,
+                    left: 72,
+                    right: 185,
                     backgroundColor: '#1E3A8A',
                     border: '8px solid #FACC15',
-                    padding: '32px 36px',
-                    boxShadow: '14px 14px 0px #0F172A',
-                    transform: `scale(${interpolate(ticketPop, [0, 1], [0.7, 1])}) rotate(-1.5deg)`,
+                    padding: '28px 30px',
+                    boxShadow: '12px 12px 0px #0F172A',
+                    transform: `scale(${interpolate(ticketPop, [0, 1], [0.8, 1])}) rotate(-1.5deg)`,
                     textAlign: 'center',
                   }}
                 >
-                  <div style={{ fontFamily: montserratFont, fontWeight: 900, fontSize: 28, color: '#FACC15', letterSpacing: '0.14em' }}>YEAR 2000 • DALLAS</div>
-                  <div style={{ fontFamily: oswaldFont, fontSize: 102, color: '#FFFFFF', lineHeight: 0.94, marginTop: 8 }}>
-                    BUY NETFLIX FOR $50M?
+                  <div style={{ fontFamily: montserratFont, fontWeight: 900, fontSize: 26, color: '#FACC15', letterSpacing: '0.14em' }}>DALLAS BOARDROOM // $50M DEAL</div>
+                  <div style={{ fontFamily: oswaldFont, fontSize: 88, color: '#FFFFFF', lineHeight: 0.94, marginTop: 8 }}>
+                    $50,000,000 OFFER
                   </div>
                 </div>
               </div>
             );
           }
-          // Shot 1B (101..181): Bright Daylight Ivory Desk with Torn Check Plate
+          if (f < 101) {
+            const sf = f - 33;
+            return (
+              <WhipPanRig direction="left" enterFrames={6}>
+                <Img
+                  src={staticFile('assets/v3_blockbuster_shelf.jpg')}
+                  style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${interpolate(sf, [0, 68], [1.14, 1.28])})` }}
+                />
+                <div style={{ position: 'absolute', inset: 0, background: 'rgba(15, 23, 42, 0.56)' }} />
+                <div style={{ position: 'absolute', top: 310, left: 72, right: 185, textAlign: 'center' }}>
+                  <div style={{ display: 'inline-block', backgroundColor: '#FACC15', color: '#0F172A', fontFamily: montserratFont, fontWeight: 900, fontSize: 28, padding: '8px 20px', boxShadow: '6px 6px 0px #0F172A' }}>
+                    9,000 STORES VS. ZERO DEBT
+                  </div>
+                  <div style={{ fontFamily: oswaldFont, fontSize: 94, color: '#FFFFFF', lineHeight: 0.94, marginTop: 18, textShadow: '6px 6px 0px #0F172A' }}>
+                    THEY LAUGHED HIM OUT.
+                  </div>
+                </div>
+              </WhipPanRig>
+            );
+          }
+          // Shot 1C (101..181): Bright Daylight Ivory Desk with Torn Check Plate
           return (
             <WhipPanRig direction="down" enterFrames={7}>
               <div style={{ position: 'absolute', inset: 0, backgroundColor: '#FAF8F5' }}>
                 <Img src={staticFile('assets/v3_netflix_mailer.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${interpolate(f - 101, [0, 80], [1.14, 1.02])})` }} />
-                <div style={{ position: 'absolute', top: 180, left: 72, right: 72, textAlign: 'center' }}>
-                  <div style={{ fontFamily: oswaldFont, fontSize: 118, color: '#E11D48', lineHeight: 0.9, textShadow: '6px 6px 0px #FFFFFF' }}>
+                <div style={{ position: 'absolute', top: 295, left: 72, right: 185, textAlign: 'center' }}>
+                  <div style={{ fontFamily: oswaldFont, fontSize: 108, color: '#E11D48', lineHeight: 0.9, textShadow: '6px 6px 0px #FFFFFF' }}>
                     “LAUGHED OUT”
                   </div>
-                  <div style={{ fontFamily: montserratFont, fontWeight: 900, fontSize: 34, color: '#0F172A', backgroundColor: '#FACC15', display: 'inline-block', padding: '10px 26px', marginTop: 22, boxShadow: '6px 6px 0px #0F172A' }}>
+                  <div style={{ fontFamily: montserratFont, fontWeight: 900, fontSize: 32, color: '#0F172A', backgroundColor: '#FACC15', display: 'inline-block', padding: '10px 24px', marginTop: 22, boxShadow: '6px 6px 0px #0F172A' }}>
                     $50M CHECK REFUSED
                   </div>
                 </div>
@@ -75,10 +98,10 @@ export const Video3Blockbuster: React.FC = () => {
         })()}
       </Sequence>
 
-      {/* BEAT 2 (181..445): Bright Editorial Collage — Bleeding Cash vs 9,000 Stores & $800M Late Fees */}
-      <Sequence from={181} durationInFrames={264}>
+      {/* BEAT 2 */}
+      <Sequence from={b1} durationInFrames={b2 - b1}>
         {(() => {
-          const f = frame - 181;
+          const f = frame - b1;
           const storesCount = Math.round(interpolate(f, [40, 125], [100, 9000], { easing: WHIP_EASE, extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }));
           const feesCount = Math.round(interpolate(f, [95, 165], [50, 800], { easing: WHIP_EASE, extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }));
           return (
@@ -90,7 +113,7 @@ export const Video3Blockbuster: React.FC = () => {
                   backgroundColor: '#FAF8F5',
                   backgroundImage: 'radial-gradient(rgba(15, 23, 42, 0.09) 1.5px, transparent 1.5px)',
                   backgroundSize: '28px 28px',
-                  padding: '170px 68px 260px',
+                  padding: '280px 185px 380px 68px',
                   display: 'flex',
                   flexDirection: 'column',
                   justifyContent: 'space-between',
@@ -129,17 +152,17 @@ export const Video3Blockbuster: React.FC = () => {
         })()}
       </Sequence>
 
-      {/* BEAT 3 (445..557): Red Mailer Pivot & Streaming Match-Cut */}
-      <Sequence from={445} durationInFrames={112}>
+      {/* BEAT 3 */}
+      <Sequence from={b2} durationInFrames={b3 - b2}>
         {(() => {
-          const f = frame - 445;
+          const f = frame - b2;
           const isStream = f >= 58;
           return (
             <div style={{ position: 'absolute', inset: 0, backgroundColor: isStream ? '#111827' : '#FAF8F5' }}>
               {!isStream ? (
                 <div style={{ position: 'absolute', inset: 0 }}>
                   <Img src={staticFile('assets/v3_netflix_mailer.jpg')} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${interpolate(f, [0, 58], [1.0, 1.18])})` }} />
-                  <div style={{ position: 'absolute', bottom: 260, left: 68, right: 68, textAlign: 'center', fontFamily: oswaldFont, fontSize: 98, color: '#E11D48', textShadow: '4px 4px 0px #FFFFFF' }}>
+                  <div style={{ position: 'absolute', top: 360, left: 72, right: 185, textAlign: 'center', fontFamily: oswaldFont, fontSize: 94, color: '#E11D48', textShadow: '4px 4px 0px #FFFFFF' }}>
                     ZERO LATE FEES.
                   </div>
                 </div>
@@ -160,11 +183,11 @@ export const Video3Blockbuster: React.FC = () => {
         })()}
       </Sequence>
 
-      {/* BEAT 4 (557..766): Melancholic Shuttered Storefront (2010 Bankruptcy) -> $300B Pivot */}
-      <Sequence from={557} durationInFrames={209}>
+      {/* BEAT 4 */}
+      <Sequence from={b3} durationInFrames={b4 - b3}>
         {(() => {
-          const f = frame - 557;
-          const isToday = f >= 110;
+          const f = frame - b3;
+          const isToday = f >= Math.round((b4 - b3) * 0.52);
           return (
             <div style={{ position: 'absolute', inset: 0 }}>
               {!isToday ? (
@@ -191,19 +214,19 @@ export const Video3Blockbuster: React.FC = () => {
         })()}
       </Sequence>
 
-      {/* BEAT 5 (766..891): Bright Ivory Moral Contrast Finale */}
-      <Sequence from={766} durationInFrames={125}>
-        <div style={{ position: 'absolute', inset: 0, backgroundColor: '#FAF8F5', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: 72, textAlign: 'center' }}>
-          <div style={{ fontFamily: oswaldFont, fontSize: 98, color: '#0F172A', lineHeight: 0.96 }}>
-            DON’T PROTECT <span style={{ color: '#1E3A8A' }}>LATE FEES</span>
+      {/* BEAT 5: Bright Ivory Syntactic Loop Bridge */}
+      <Sequence from={b4} durationInFrames={Math.max(45, endF - b4)}>
+        <div style={{ position: 'absolute', inset: 0, backgroundColor: '#FAF8F5', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: '290px 185px 460px 68px', textAlign: 'center' }}>
+          <div style={{ fontFamily: oswaldFont, fontSize: 90, color: '#0F172A', lineHeight: 0.96 }}>
+            PROTECTING <span style={{ color: '#1E3A8A' }}>LATE FEES</span>
           </div>
-          <div style={{ fontFamily: oswaldFont, fontSize: 98, color: '#E11D48', lineHeight: 0.96, marginTop: 18 }}>
-            WHEN THE FUTURE KNOCKS.
+          <div style={{ fontFamily: oswaldFont, fontSize: 90, color: '#E11D48', lineHeight: 0.96, marginTop: 18 }}>
+            IS THE EXACT REASON WHY
           </div>
         </div>
       </Sequence>
 
-      <DaylightCleanCaptions cues={timings.pills} invertDarkBg={frame >= 445 && frame < 766} />
+      <DaylightCleanCaptions cues={timings.pills} invertDarkBg={frame >= b2 + 58 && frame < b3 + Math.round((b4 - b3) * 0.52)} />
       <FilmGrainAndVignette intensity={0.08} />
     </div>
   );
